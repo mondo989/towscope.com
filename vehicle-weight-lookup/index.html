@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle Weight Lookup: curb weights for scrap pricing | TowScope</title>
+<meta name="description" content="Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Coming soon to TowScope. Request a vehicle.">
+<link rel="canonical" href="https://towscope.com/vehicle-weight-lookup/">
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="Vehicle Weight Lookup: curb weights for scrap pricing | TowScope">
+<meta property="og:description" content="Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Coming soon to TowScope. Request a vehicle.">
+<meta property="og:url" content="https://towscope.com/vehicle-weight-lookup/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/junk-car-offer-calculator/">Offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap value</a>
+<a href="/vehicle-weight-lookup/" aria-current="page">Weight lookup</a>
+<a href="/#faq">FAQ</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap page-hero">
+<p class="eyebrow" style="margin-bottom:16px">Database · in progress</p>
+<h1 class="display-1">Vehicle weight lookup</h1>
+<p class="lede">Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Search opens to early-access buyers first.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="#request" data-track="lookup_request">Request a vehicle</a>
+<a class="btn btn-ghost" href="#join" data-track="lookup_join">Join early access</a>
+</div>
+</section>
+<div class="ticks" aria-hidden="true"></div>
+<section class="wrap section split">
+<div class="prose">
+<h2>What you'll get</h2>
+<p>Pick the year, make and model. If the weight depends on something like cab, bed or drivetrain, we ask that one question. Every result shows where the weight came from.</p>
+<h2>Where weights come from</h2>
+<ul>
+<li>NHTSA vehicle data for US makes and models by year</li>
+<li>Transport Canada vehicle specifications for curb weight</li>
+<li>Manufacturer specification documents to verify the most requested vehicles</li>
+</ul>
+<p>We never use gross vehicle weight rating, payload or towing capacity in place of curb weight.</p>
+</div>
+<div>
+<div class="labels" role="list" aria-label="Confidence labels">
+<div role="listitem"><b>US verified</b><span>One weight, confirmed configuration</span></div>
+<div role="listitem"><b>Canadian estimate</b><span>Matched spec, labeled as an estimate</span></div>
+<div role="listitem"><b>Range</b><span>Offer is based on the low end</span></div>
+<div role="listitem" class="warn"><b>Enter weight</b><span>Not covered yet. Request it.</span></div>
+</div>
+<p class="muted" style="font-size:16px;margin-top:20px">Already know the weight? Use the <a href="/junk-car-offer-calculator/">junk car offer calculator</a>.</p>
+</div>
+</section>
+<section id="request" class="rule">
+<div class="wrap section split">
+<div>
+<h2 class="display-2" style="font-size:44px;margin:0 0 12px">Request a vehicle</h2>
+<p class="muted" style="margin:0;font-size:18px">Which vehicles do you get calls about most? We verify the most requested first.</p>
+</div>
+<div>
+<form class="form-row" data-lead="vehicle_request">
+<label class="f">Year<input name="year" inputmode="numeric" required pattern="(19|20)[0-9]{2}" maxlength="4" title="Four-digit year"></label>
+<label class="f">Make<input name="make" required></label>
+<label class="f">Model<input name="model" required></label>
+<label class="f">Trim (optional)<input name="trim"></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-light">Request vehicle</button>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>Thanks. Request logged.</p>
+</div>
+</div>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">Early access</p>
+<h2 class="display-2" style="margin-bottom:16px">Get TowScope first.</h2>
+<p style="margin:0;font-size:19px">We're starting with buyers in Michigan. Tell us how you work and we'll set you up. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f full">State<input name="state" value="Michigan" autocomplete="address-level1"></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope.</p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/calc.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

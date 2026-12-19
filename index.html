@@ -3,23 +3,201 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TowScope: scrap vehicle weights and offer calculator</title>
-<meta name="description" content="TowScope helps scrap buyers and towing pros look up vehicle weights and work out a maximum offer from their own yard rates. Coming soon.">
+<title>TowScope: scrap car offer calculator and vehicle weights</title>
+<meta name="description" content="Know what to offer before you hook up. Look up vehicle weights, calculate scrap value and protect your profit using your own scrapyard rates.">
 <link rel="canonical" href="https://towscope.com/">
-<style>
-:root{color-scheme:dark}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1c1e21;color:#f4f4f2;font:18px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{max-width:36rem;padding:2rem}
-.mark{display:inline-block;background:#ff6a13;color:#1c1e21;font-weight:800;letter-spacing:.04em;padding:.2rem .6rem;border-radius:4px}
-h1{font-size:2.2rem;line-height:1.15;margin:1rem 0 .5rem}
-p{color:#c9cac6}
-</style>
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="TowScope: scrap car offer calculator and vehicle weights">
+<meta property="og:description" content="Know what to offer before you hook up. Look up vehicle weights, calculate scrap value and protect your profit using your own scrapyard rates.">
+<meta property="og:url" content="https://towscope.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "TowScope", "url": "https://towscope.com/"}</script>
 </head>
 <body>
-<main>
-<span class="mark">TOWSCOPE</span>
-<h1>Know what to offer before you hook up.</h1>
-<p>Vehicle weights and a scrap offer calculator built for independent buyers and towing pros. Launching soon in Michigan.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/junk-car-offer-calculator/">Offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap value</a>
+<a href="/vehicle-weight-lookup/">Weight lookup</a>
+<a href="/#faq">FAQ</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div class="hero-copy">
+<p class="eyebrow">For scrap buyers + towing pros · Michigan pilot</p>
+<h1 class="display-1">Know what to offer before you hook up.</h1>
+<p class="lede">Look up vehicle weights, calculate scrap value and protect your profit using your own scrapyard rates.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="#calc" data-track="hero_calculator">Try the calculator</a>
+<a class="btn btn-ghost" href="#join" data-track="hero_join">Join early access</a>
+</div>
+<ul class="chips" aria-label="What goes into your number"><li>YOUR YARD RATE</li><li>YOUR HAUL COST</li><li>YOUR PROFIT</li></ul>
+</div>
+<form class="ticket" id="calc" data-calc data-remember aria-labelledby="calc-title" novalidate>
+<div class="ticket-head"><strong id="calc-title">OFFER TICKET</strong><span>Illustrative · 2014 Chevrolet Malibu</span></div>
+<div class="ticket-fields">
+<label class="f">Weight (lbs)<input name="weightLbs" inputmode="decimal" value="3500" autocomplete="off"></label>
+<label class="f">Yard rate ($)<input name="rate" inputmode="decimal" value="225" autocomplete="off"></label>
+<label class="f">Rate unit<select name="unit"><option value="net_ton" selected>Net ton</option><option value="gross_ton">Gross ton</option><option value="cwt">Hundredweight</option><option value="lb">Pound</option></select></label>
+<label class="f">Transport ($)<input name="transport" inputmode="decimal" value="45" autocomplete="off"></label>
+<label class="f">Target profit ($)<input name="targetProfit" inputmode="decimal" value="100" autocomplete="off"></label>
+<label class="f">Seller's ask ($)<input name="askingPrice" inputmode="decimal" placeholder="optional" autocomplete="off"></label>
+<p class="f full field-error" data-errors role="alert" hidden></p>
+</div>
+<div class="ticket-lines" aria-live="polite">
+<div><span>Est. yard payout</span><b data-out="payout">$393.75</b></div>
+<div class="sub"><span>Transportation</span><span data-out="transport">−$45.00</span></div>
+<div class="sub"><span>Target profit</span><span data-out="profit">−$100.00</span></div>
+</div>
+<div class="ticket-total" aria-live="polite">
+<div class="label">MAXIMUM OFFER</div>
+<div data-show="ok"><div class="big-number" data-out="maxOffer">$248.75</div></div>
+<div data-show="short" hidden><div class="shortfall">Target profit unavailable · short <span data-out="shortfall"></span></div></div>
+<div data-show="ask" hidden><div class="at-ask">Profit at seller's ask: <strong data-out="atAsk"></strong></div></div>
+<p class="fine">Estimate. Your yard's grading and scale weight decide the final payout.</p>
+</div>
+</form>
+
+</section>
+<div class="ticks" aria-hidden="true"></div>
+
+<section id="how" class="wrap section">
+<p class="eyebrow">01 / How it works</p>
+<h2 class="display-2">Ten seconds from the call to your number.</h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Identify the vehicle</h3><p>Year, make and model. We ask more only when it changes the weight, like cab or drivetrain. Know the weight already? Type it in.</p></div>
+<div class="step"><div class="n">2</div><h3>Use your yard's rate</h3><p>Net ton, gross ton, hundredweight or pound. Save your yard once and it stays on your phone.</p></div>
+<div class="step"><div class="n">3</div><h3>Make the offer</h3><p>See your maximum offer after hauling and profit, and what you'd clear at the seller's asking price.</p></div>
+</div>
+</section>
+
+<section class="on-paper">
+<div class="wrap section">
+<p class="eyebrow">02 / Who it's for</p>
+<h2 class="display-2">Built for scrap buyers and towing professionals.</h2>
+<div class="audiences">
+<div><h3>Independent scrap buyers</h3><p>Quote fast without guessing the weight or overpaying for a car.</p></div>
+<div><h3>Tow operators</h3><p>Price junk pickups on the spot, with your haul cost already counted.</p></div>
+<div><h3>Junk car removal</h3><p>Keep a steady margin across every call, whatever the yard pays this week.</p></div>
+<div class="accent"><h3>Your numbers, not ours</h3><p>Rates you negotiated stay on your device. We never publish them.</p></div>
+</div>
+</div>
+</section>
+
+<section id="weights" class="wrap section split">
+<div>
+<p class="eyebrow">03 / Vehicle weight database</p>
+<h2 class="display-2" style="margin-bottom:20px">Every weight shows where it came from.</h2>
+<p class="muted" style="margin:0;font-size:18px">US passenger cars, SUVs, vans and light pickups, model years 2000 to 2020 first. Built from government vehicle specifications and checked against manufacturer documents. When we aren't sure, we say so and show the range.</p>
+<p style="margin:24px 0 0"><a href="/vehicle-weight-lookup/">About the weight lookup →</a></p>
+</div>
+<div class="labels" role="list" aria-label="Confidence labels">
+<div role="listitem"><b>US verified</b><span>One weight, confirmed configuration</span></div>
+<div role="listitem"><b>Canadian estimate</b><span>Matched spec, labeled as an estimate</span></div>
+<div role="listitem"><b>Range</b><span>Offer is based on the low end</span></div>
+<div role="listitem" class="warn"><b>Enter weight</b><span>Not covered yet. Tell us below.</span></div>
+</div>
+</section>
+
+<section class="rule" style="border-bottom:1px solid var(--line)">
+<div class="wrap section">
+<p class="eyebrow">04 / Coming later</p>
+<h2 class="display-2" style="margin-bottom:16px">Towing features on the way.</h2>
+<p class="muted" style="margin:0 0 40px;font-size:18px;max-width:680px">Each one is checked against the manufacturer's documentation for the exact vehicle before it ships.</p>
+<ul class="features">
+<li><small>PLANNED</small><h3>Flatbed tie-down points</h3></li>
+<li><small>PLANNED</small><h3>Winching locations</h3></li>
+<li><small>PLANNED</small><h3>Emergency neutral release</h3></li>
+<li><small>PLANNED</small><h3>Drivetrain towing limits</h3></li>
+</ul>
+</div>
+</section>
+<section id="faq">
+<div class="wrap narrow section">
+<p class="eyebrow">05 / FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Questions buyers ask.</h2>
+<div class="faq">
+<details open><summary>Is the offer price guaranteed?</summary><p>No. It's an estimate from the weight and the rate you enter. Your yard's grading and scale ticket decide the final payout, and you always make the final offer.</p></details>
+<details><summary>Where do the vehicle weights come from?</summary><p>Government vehicle specifications from NHTSA and Transport Canada, checked against manufacturer documents. Each result is labeled with its source and how sure we are.</p></details>
+<details><summary>Does TowScope know my yard's prices?</summary><p>No. You enter the rate your yard pays you. It's saved in your browser on your phone and never sent to us.</p></details>
+<details><summary>Which units can my yard rate be in?</summary><p>Net ton (2,000 lb), gross ton (2,240 lb), hundredweight (100 lb) or per pound.</p></details>
+<details><summary>Is it only for Michigan?</summary><p>The pilot starts with Michigan buyers, but the calculator works anywhere you know your yard's rate.</p></details>
+<details><summary>What does it cost?</summary><p>Free during early access.</p></details>
+</div>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the offer price guaranteed?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's an estimate from the weight and the rate you enter. Your yard's grading and scale ticket decide the final payout, and you always make the final offer."}}, {"@type": "Question", "name": "Where do the vehicle weights come from?", "acceptedAnswer": {"@type": "Answer", "text": "Government vehicle specifications from NHTSA and Transport Canada, checked against manufacturer documents. Each result is labeled with its source and how sure we are."}}, {"@type": "Question", "name": "Does TowScope know my yard's prices?", "acceptedAnswer": {"@type": "Answer", "text": "No. You enter the rate your yard pays you. It's saved in your browser on your phone and never sent to us."}}, {"@type": "Question", "name": "Which units can my yard rate be in?", "acceptedAnswer": {"@type": "Answer", "text": "Net ton (2,000 lb), gross ton (2,240 lb), hundredweight (100 lb) or per pound."}}, {"@type": "Question", "name": "Is it only for Michigan?", "acceptedAnswer": {"@type": "Answer", "text": "The pilot starts with Michigan buyers, but the calculator works anywhere you know your yard's rate."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free during early access."}}]}</script>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">06 / EARLY ACCESS</p>
+<h2 class="display-2" style="margin-bottom:16px">Get TowScope first.</h2>
+<p style="margin:0;font-size:19px">We're starting with buyers in Michigan. Tell us how you work and we'll set you up. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f full">State<input name="state" value="Michigan" autocomplete="address-level1"></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope.</p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+<section id="request" class="rule">
+<div class="wrap section split">
+<div>
+<h2 class="display-2" style="font-size:44px;margin:0 0 12px">Missing a vehicle?</h2>
+<p class="muted" style="margin:0;font-size:18px">Tell us what you get calls about. The most requested vehicles get verified first.</p>
+</div>
+<div>
+<form class="form-row" data-lead="vehicle_request">
+<label class="f">Year<input name="year" inputmode="numeric" required pattern="(19|20)[0-9]{2}" maxlength="4" title="Four-digit year"></label>
+<label class="f">Make<input name="make" required></label>
+<label class="f">Model<input name="model" required></label>
+<label class="f">Trim (optional)<input name="trim"></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-light">Request vehicle</button>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>Thanks. Request logged.</p>
+</div>
+</div>
+</section>
+
 </main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/calc.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

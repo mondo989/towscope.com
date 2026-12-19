@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junk Car Offer Calculator: work out your maximum offer | TowScope</title>
+<meta name="description" content="Free junk car offer calculator for scrap buyers and tow operators. Enter the weight, your yard rate, hauling and target profit to get the most you should pay.">
+<link rel="canonical" href="https://towscope.com/junk-car-offer-calculator/">
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="Junk Car Offer Calculator: work out your maximum offer | TowScope">
+<meta property="og:description" content="Free junk car offer calculator for scrap buyers and tow operators. Enter the weight, your yard rate, hauling and target profit to get the most you should pay.">
+<meta property="og:url" content="https://towscope.com/junk-car-offer-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/junk-car-offer-calculator/" aria-current="page">Offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap value</a>
+<a href="/vehicle-weight-lookup/">Weight lookup</a>
+<a href="/#faq">FAQ</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap page-hero">
+<p class="eyebrow" style="margin-bottom:16px">Calculator · free</p>
+<h1 class="display-1">Junk car offer calculator</h1>
+<p class="lede">Work out the most you should pay for a junk car, from your own yard rate, hauling cost and the profit you want to keep.</p>
+</section>
+<section class="wrap calc-solo" style="padding-bottom:72px">
+<form class="ticket" id="calc" data-calc data-remember aria-labelledby="calc-title" novalidate>
+<div class="ticket-head"><strong id="calc-title">OFFER TICKET</strong><span>Illustrative · 2014 Chevrolet Malibu</span></div>
+<div class="ticket-fields">
+<label class="f">Weight (lbs)<input name="weightLbs" inputmode="decimal" value="3500" autocomplete="off"></label>
+<label class="f">Yard rate ($)<input name="rate" inputmode="decimal" value="225" autocomplete="off"></label>
+<label class="f">Rate unit<select name="unit"><option value="net_ton" selected>Net ton</option><option value="gross_ton">Gross ton</option><option value="cwt">Hundredweight</option><option value="lb">Pound</option></select></label>
+<label class="f">Transport ($)<input name="transport" inputmode="decimal" value="45" autocomplete="off"></label>
+<label class="f">Target profit ($)<input name="targetProfit" inputmode="decimal" value="100" autocomplete="off"></label>
+<label class="f">Seller's ask ($)<input name="askingPrice" inputmode="decimal" placeholder="optional" autocomplete="off"></label>
+<p class="f full field-error" data-errors role="alert" hidden></p>
+</div>
+<div class="ticket-lines" aria-live="polite">
+<div><span>Est. yard payout</span><b data-out="payout">$393.75</b></div>
+<div class="sub"><span>Transportation</span><span data-out="transport">−$45.00</span></div>
+<div class="sub"><span>Target profit</span><span data-out="profit">−$100.00</span></div>
+</div>
+<div class="ticket-total" aria-live="polite">
+<div class="label">MAXIMUM OFFER</div>
+<div data-show="ok"><div class="big-number" data-out="maxOffer">$248.75</div></div>
+<div data-show="short" hidden><div class="shortfall">Target profit unavailable · short <span data-out="shortfall"></span></div></div>
+<div data-show="ask" hidden><div class="at-ask">Profit at seller's ask: <strong data-out="atAsk"></strong></div></div>
+<p class="fine">Estimate. Your yard's grading and scale weight decide the final payout.</p>
+</div>
+</form>
+
+</section>
+<div class="ticks" aria-hidden="true"></div>
+<section class="wrap section prose">
+<h2>How the maximum offer is worked out</h2>
+<ol>
+<li><strong>Yard payout</strong> = vehicle weight × your yard rate per pound.</li>
+<li><strong>Maximum offer</strong> = yard payout − transportation − your target profit.</li>
+<li><strong>Profit at the seller's ask</strong> = yard payout − transportation − asking price.</li>
+</ol>
+<p>If the maximum offer would be below zero, the calculator tells you how far short you are instead. That car can't hit your target profit at this yard rate.</p>
+<h2>Worked example</h2>
+<div class="table-box"><table class="data">
+<caption class="hp">Illustrative calculation for a 2014 Chevrolet Malibu</caption>
+<tbody>
+<tr><td>Vehicle weight (illustrative)</td><td class="num">3,500 lbs</td></tr>
+<tr><td>Yard rate</td><td class="num">$225 / net ton</td></tr>
+<tr><td>Estimated yard payout</td><td class="num">$393.75</td></tr>
+<tr><td>Transportation</td><td class="num">−$45.00</td></tr>
+<tr><td>Target profit</td><td class="num">−$100.00</td></tr>
+<tr><td><strong>Maximum offer</strong></td><td class="num"><strong>$248.75</strong></td></tr>
+</tbody></table></div>
+<p>If the seller asks $200, you'd clear $148.75 after hauling.</p>
+<h2>Before you quote</h2>
+<ul>
+<li>Use the rate your yard actually pays you for this grade, complete or incomplete.</li>
+<li>Count every cost of the trip: fuel, driver time, tolls and any yard fees.</li>
+<li>Scale weight beats any lookup. Treat the result as a ceiling, not a promise.</li>
+</ul>
+</section>
+<section id="faq">
+<div class="wrap narrow section">
+<p class="eyebrow">FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Common questions.</h2>
+<div class="faq">
+<details open><summary>What should I offer for a junk car?</summary><p>Start from what your yard will pay for it, subtract what it costs you to haul it, then subtract the profit you need. Whatever is left is the most you should offer.</p></details>
+<details><summary>Does the seller's asking price change my maximum offer?</summary><p>No. It only shows what you'd clear if you paid the asking price, so you can decide whether to counter.</p></details>
+<details><summary>Is the result guaranteed?</summary><p>No. It's an estimate. The yard's grading and scale weight decide what you're actually paid.</p></details>
+</div>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I offer for a junk car?", "acceptedAnswer": {"@type": "Answer", "text": "Start from what your yard will pay for it, subtract what it costs you to haul it, then subtract the profit you need. Whatever is left is the most you should offer."}}, {"@type": "Question", "name": "Does the seller's asking price change my maximum offer?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only shows what you'd clear if you paid the asking price, so you can decide whether to counter."}}, {"@type": "Question", "name": "Is the result guaranteed?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's an estimate. The yard's grading and scale weight decide what you're actually paid."}}]}</script>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">Early access</p>
+<h2 class="display-2" style="margin-bottom:16px">Get TowScope first.</h2>
+<p style="margin:0;font-size:19px">We're starting with buyers in Michigan. Tell us how you work and we'll set you up. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f full">State<input name="state" value="Michigan" autocomplete="address-level1"></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope.</p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/calc.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
