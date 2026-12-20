@@ -35,12 +35,12 @@
 </header>
 <main id="main">
 <section class="wrap page-hero">
-<p class="eyebrow" style="margin-bottom:16px">Database · in progress</p>
+<p class="eyebrow" style="margin-bottom:16px"><span class="pill">Coming to early access</span></p>
 <h1 class="display-1">Vehicle weight lookup</h1>
-<p class="lede">Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Search opens to early-access buyers first.</p>
+<p class="lede">Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Search opens to early-access members first. Until then, enter a weight you know in the <a href="/junk-car-offer-calculator/">offer calculator</a>.</p>
 <div class="cta-row">
-<a class="btn btn-primary" href="#request" data-track="lookup_request">Request a vehicle</a>
-<a class="btn btn-ghost" href="#join" data-track="lookup_join">Join early access</a>
+<a class="btn btn-primary" href="#join" data-track="lookup_join">Get lookup first</a>
+<a class="btn btn-ghost" href="#request" data-track="lookup_request">Request a vehicle</a>
 </div>
 </section>
 <div class="ticks" aria-hidden="true"></div>
@@ -90,19 +90,23 @@
 <div class="wrap section split">
 <div>
 <p class="eyebrow">Early access</p>
-<h2 class="display-2" style="margin-bottom:16px">Get TowScope first.</h2>
-<p style="margin:0;font-size:19px">We're starting with buyers in Michigan. Tell us how you work and we'll set you up. Free during early access.</p>
+<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
 </div>
 <div class="panel">
 <form class="form-grid" data-lead="early_access">
-<label class="f">Name<input name="name" autocomplete="name"></label>
 <label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
 <label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<details class="extra full dark"><summary>Add details <span>optional</span></summary>
+<div class="extra-fields three">
+<label class="f">Name<input name="name" autocomplete="name"></label>
 <label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
-<label class="f full">State<input name="state" value="Michigan" autocomplete="address-level1"></label>
+<label class="f">State<input name="state" placeholder="Michigan" autocomplete="address-level1"></label>
+</div>
+</details>
 <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
 <button type="submit" class="btn btn-primary">Join early access</button>
-<p class="form-note">We'll only use your email to contact you about TowScope.</p>
+<p class="form-note">We'll only use your email to contact you about TowScope. <a href="/privacy/">Privacy</a></p>
 </form>
 <p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
 </div>
@@ -117,6 +121,7 @@
 <a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
 <a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
 <a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/privacy/">Privacy</a>
 </nav>
 <span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
 </div>

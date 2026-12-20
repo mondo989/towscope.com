@@ -35,25 +35,34 @@
 </header>
 <main id="main">
 <section class="wrap page-hero">
-<p class="eyebrow" style="margin-bottom:16px">Calculator · free</p>
+<p class="eyebrow" style="margin-bottom:16px">Free calculator · No signup required</p>
 <h1 class="display-1">Junk car offer calculator</h1>
 <p class="lede">Work out the most you should pay for a junk car, from your own yard rate, hauling cost and the profit you want to keep.</p>
 </section>
 <section class="wrap calc-solo" style="padding-bottom:72px">
 <form class="ticket" id="calc" data-calc data-remember aria-labelledby="calc-title" novalidate>
-<div class="ticket-head"><strong id="calc-title">OFFER TICKET</strong><span>Illustrative · 2014 Chevrolet Malibu</span></div>
+<div class="ticket-head"><strong id="calc-title">OFFER TICKET</strong><span data-caption>Example calculation</span></div>
 <div class="ticket-fields">
 <label class="f">Weight (lbs)<input name="weightLbs" inputmode="decimal" value="3500" autocomplete="off"></label>
 <label class="f">Yard rate ($)<input name="rate" inputmode="decimal" value="225" autocomplete="off"></label>
-<label class="f">Rate unit<select name="unit"><option value="net_ton" selected>Net ton</option><option value="gross_ton">Gross ton</option><option value="cwt">Hundredweight</option><option value="lb">Pound</option></select></label>
+<label class="f full">Rate unit<select name="unit"><option value="net_ton" selected>Net ton · 2,000 lb</option><option value="gross_ton">Gross ton · 2,240 lb</option><option value="cwt">Hundredweight · 100 lb</option><option value="lb">Pound</option></select></label>
 <label class="f">Transport ($)<input name="transport" inputmode="decimal" value="45" autocomplete="off"></label>
 <label class="f">Target profit ($)<input name="targetProfit" inputmode="decimal" value="100" autocomplete="off"></label>
-<label class="f">Seller's ask ($)<input name="askingPrice" inputmode="decimal" placeholder="optional" autocomplete="off"></label>
+<label class="f full">Seller's asking price ($)<input name="askingPrice" inputmode="decimal" placeholder="optional" autocomplete="off"></label>
+<details class="extra full"><summary>Additional costs <span>yard deductions, fees, fuel</span></summary>
+<div class="extra-fields">
+<label class="f">Yard deductions ($)<input name="deductions" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Other costs ($)<input name="otherCosts" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+</div>
+<p class="hint">Deductions come off the yard payout (tires, fluids, fuel tank). Other costs are yours: fuel, driver time, tolls, fees.</p>
+</details>
 <p class="f full field-error" data-errors role="alert" hidden></p>
 </div>
 <div class="ticket-lines" aria-live="polite">
 <div><span>Est. yard payout</span><b data-out="payout">$393.75</b></div>
+<div class="sub" data-show="ded" hidden><span>incl. yard deductions</span><span data-out="deductions"></span></div>
 <div class="sub"><span>Transportation</span><span data-out="transport">−$45.00</span></div>
+<div class="sub" data-show="other" hidden><span>Other costs</span><span data-out="other"></span></div>
 <div class="sub"><span>Target profit</span><span data-out="profit">−$100.00</span></div>
 </div>
 <div class="ticket-total" aria-live="polite">
@@ -63,16 +72,21 @@
 <div data-show="ask" hidden><div class="at-ask">Profit at seller's ask: <strong data-out="atAsk"></strong></div></div>
 <p class="fine">Estimate. Your yard's grading and scale weight decide the final payout.</p>
 </div>
+<div class="ticket-cta">
+<p><strong>Want the weight filled in automatically?</strong> Join early access for vehicle lookup and faster quotes.</p>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="ticket_join">Join early access</a>
+</div>
 </form>
 
+<aside class="side-tools" aria-label="More free tools"><h2>More free tools</h2><a href="/scrap-car-value-calculator/">Scrap car value calculator</a><p>Just the yard payout: weight × your rate.</p><a href="/vehicle-weight-lookup/">Vehicle weight lookup</a><p>Coming to early access.</p></aside>
 </section>
 <div class="ticks" aria-hidden="true"></div>
 <section class="wrap section prose">
 <h2>How the maximum offer is worked out</h2>
 <ol>
-<li><strong>Yard payout</strong> = vehicle weight × your yard rate per pound.</li>
-<li><strong>Maximum offer</strong> = yard payout − transportation − your target profit.</li>
-<li><strong>Profit at the seller's ask</strong> = yard payout − transportation − asking price.</li>
+<li><strong>Yard payout</strong> = vehicle weight × your yard rate per pound − yard deductions.</li>
+<li><strong>Maximum offer</strong> = yard payout − transportation − other costs − your target profit.</li>
+<li><strong>Profit at the seller's ask</strong> = yard payout − transportation − other costs − asking price.</li>
 </ol>
 <p>If the maximum offer would be below zero, the calculator tells you how far short you are instead. That car can't hit your target profit at this yard rate.</p>
 <h2>Worked example</h2>
@@ -111,19 +125,23 @@
 <div class="wrap section split">
 <div>
 <p class="eyebrow">Early access</p>
-<h2 class="display-2" style="margin-bottom:16px">Get TowScope first.</h2>
-<p style="margin:0;font-size:19px">We're starting with buyers in Michigan. Tell us how you work and we'll set you up. Free during early access.</p>
+<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
 </div>
 <div class="panel">
 <form class="form-grid" data-lead="early_access">
-<label class="f">Name<input name="name" autocomplete="name"></label>
 <label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
 <label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<details class="extra full dark"><summary>Add details <span>optional</span></summary>
+<div class="extra-fields three">
+<label class="f">Name<input name="name" autocomplete="name"></label>
 <label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
-<label class="f full">State<input name="state" value="Michigan" autocomplete="address-level1"></label>
+<label class="f">State<input name="state" placeholder="Michigan" autocomplete="address-level1"></label>
+</div>
+</details>
 <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
 <button type="submit" class="btn btn-primary">Join early access</button>
-<p class="form-note">We'll only use your email to contact you about TowScope.</p>
+<p class="form-note">We'll only use your email to contact you about TowScope. <a href="/privacy/">Privacy</a></p>
 </form>
 <p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
 </div>
@@ -138,6 +156,7 @@
 <a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
 <a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
 <a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/privacy/">Privacy</a>
 </nav>
 <span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
 </div>
