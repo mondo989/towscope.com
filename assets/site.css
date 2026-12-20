@@ -225,3 +225,81 @@ table.data td.num { text-align: right; }
   .ticket-cta { padding: 16px 18px; }
 }
 .form-row .btn { grid-column: 1 / -1; }
+
+/* v3: tow job profit calculator */
+.tow { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 32px; align-items: start; }
+.tow .ticket { flex: none; }
+.tow-result-col { position: sticky; top: 16px; }
+.tow-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 20px 24px 0; border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
+.tow-modes label { position: relative; cursor: pointer; }
+.tow-modes input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.tow-modes span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 10px; font: 700 15px var(--body); color: var(--ink); background: #fff; text-align: center; }
+.tow-modes label + label span { border-left: 2px solid var(--ink); }
+.tow-modes input:checked + span { background: var(--ink); color: #fff; }
+.tow-modes input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: -5px; }
+.f-hint { display: block; margin: 0; font: 400 13px/1.45 var(--body); letter-spacing: 0; text-transform: none; color: var(--dark-text-2); }
+.f .f-hint { margin-top: 2px; }
+.linkish { background: none; border: 0; padding: 4px 0; font: 700 13px var(--body); color: var(--orange-dark); text-decoration: underline; cursor: pointer; }
+.miles-box { gap: 6px; }
+.legs { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 12px; }
+.legs legend { padding: 0; margin-bottom: 6px; }
+.legs .legs-sum { grid-column: 1 / -1; font-family: var(--mono); font-weight: 600; }
+.tow-costs { border-top: 2px dashed var(--paper-line); }
+.tow-costs-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; padding: 18px 24px 0; }
+.tow-costs-head strong { font: 700 15px var(--mono); letter-spacing: .1em; }
+.tow-costs-head span { font: 500 13px var(--mono); color: var(--dark-text-3); }
+.tow-costs .extra .hint + .hint { margin-top: -6px; }
+.tow-profile { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.tow-profile .f-hint { flex: 1 1 100%; }
+.btn-outline { background: transparent; border-color: #6B7076; color: var(--ink); }
+.btn-outline:hover { border-color: var(--ink); color: var(--ink); }
+.tow-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; padding: 18px 24px; background: #FFE6D6; border-radius: 0 0 4px 4px; }
+.tow-errors { padding: 20px 24px; color: #8C1D18; font-size: 15px; }
+.tow-errors p { margin: 0 0 6px; }
+.tow-errors ul { margin: 0; padding-left: 1.2em; }
+.tow-total .status { margin: 0 0 6px; display: flex; align-items: center; gap: 8px; font: 700 14px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--orange); }
+.tow-total .dot { width: 12px; height: 12px; border-radius: 50%; background: currentColor; flex: none; }
+.tow-total.s-below_cost .status { color: #FF8A80; }
+.tow-total.s-below_target .status { color: #FFC266; }
+.tow-total.s-meets .status { color: #7FDB98; }
+.tow-total.s-meets .dot { border-radius: 2px; }
+.tow-total.s-below_cost .dot { border-radius: 0; transform: rotate(45deg); width: 10px; height: 10px; }
+.tow-headline { font: 700 clamp(34px, 5.4vw, 48px)/1.1 var(--mono); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.tow-sub { margin: 8px 0 0; color: var(--text-2); font-size: 15px; }
+.tow-lines, .tow-breakdown .ticket-lines { font-variant-numeric: tabular-nums; }
+.tow-lines { border-top: 0; }
+.tow-lines .wait { border-top: 1px solid var(--paper-line); padding-top: 8px; }
+.tow-lines .wait span { max-width: 70%; }
+.ticket-lines b, .ticket-lines span:last-child { text-align: right; white-space: nowrap; }
+.ticket-lines div > span:first-child { white-space: normal; }
+.tow-breakdown { margin: 0 24px; border-top: 2px dashed var(--paper-line); }
+.tow-breakdown summary { cursor: pointer; list-style: none; padding: 14px 0; font: 700 15px var(--body); display: flex; gap: 10px; align-items: center; min-height: 48px; box-sizing: border-box; }
+.tow-breakdown summary::-webkit-details-marker { display: none; }
+.tow-breakdown summary::before { content: "+"; font: 700 18px/1 var(--mono); color: var(--orange-dark); width: 14px; }
+.tow-breakdown[open] summary::before { content: "−"; }
+.tow-breakdown .ticket-lines { margin: 0; border-top: 0; padding-top: 0; font-size: 15px; }
+.tow-included, .tow-assume { margin: 0 24px 12px; font-size: 14px; color: var(--dark-text-2); }
+.tow-included { padding-top: 12px; border-top: 1px solid var(--paper-line); }
+.tow-fine { margin: 0; padding: 0 24px 20px; color: var(--dark-text-3); }
+.transport-link { margin-top: -4px; }
+.transport-link a { color: var(--orange-dark); font-weight: 600; }
+.tow-bar { display: none; }
+@media (max-width: 899px) {
+  .tow { grid-template-columns: 1fr; gap: 24px; }
+  .tow-result-col { position: static; }
+  .tow-bar.on { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; align-items: center; gap: 10px 14px; padding: 12px 18px calc(12px + env(safe-area-inset-bottom)); background: var(--ink); border-top: 3px solid var(--orange); color: #fff; text-decoration: none; box-shadow: 0 -8px 24px rgba(0,0,0,.4); }
+  .tow-bar.on:hover { color: #fff; }
+  .tow-bar [data-bar-status] { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); flex: 0 1 auto; }
+  .tow-bar b { font: 700 22px var(--mono); flex: 1 1 auto; font-variant-numeric: tabular-nums; }
+  .tow-bar-more { font: 700 13px var(--body); color: var(--orange); }
+  body.tow-bar-on { padding-bottom: 72px; }
+}
+@media (max-width: 560px) {
+  .tow-modes { margin: 16px 18px 0; }
+  .tow-costs-head, .tow-actions { padding-left: 18px; padding-right: 18px; }
+  .tow-breakdown, .tow-included, .tow-assume { margin-left: 18px; margin-right: 18px; }
+  .tow-fine, .tow-errors { padding-left: 18px; padding-right: 18px; }
+  .legs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .legs .f input { font-size: 18px; padding: 0 10px; }
+}
+.ticket-fields > .full { grid-column: 1 / -1; }

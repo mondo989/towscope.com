@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tow Job Profit Calculator – What to Charge per Tow | TowScope</title>
+<meta name="description" content="Free tow job profit calculator. Check a tow offer against every mile and minute, or find the minimum price to quote for your hourly target. No signup.">
+<link rel="canonical" href="https://towscope.com/tow-job-profit-calculator/">
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="Tow Job Profit Calculator – What to Charge per Tow | TowScope">
+<meta property="og:description" content="Free tow job profit calculator. Check a tow offer against every mile and minute, or find the minimum price to quote for your hourly target. No signup.">
+<meta property="og:url" content="https://towscope.com/tow-job-profit-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/junk-car-offer-calculator/">Offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap value</a>
+<a href="/tow-job-profit-calculator/" aria-current="page">Tow job profit</a>
+<a href="/vehicle-weight-lookup/">Weight lookup</a>
+<a href="/#faq">FAQ</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap page-hero">
+<p class="eyebrow" style="margin-bottom:16px">Free calculator · No signup required</p>
+<h1 class="display-1">Tow Job Profit Calculator</h1>
+<p class="lede">Is this tow worth taking? Check the payout against every mile and minute, or find the minimum price to quote.</p>
+</section>
+<section class="wrap" style="padding-bottom:72px">
+<form class="tow" id="tow" data-tow novalidate aria-label="Tow job profit calculator">
+<div class="ticket tow-inputs">
+<div class="ticket-head"><strong>JOB TICKET</strong><span data-caption>Example job</span></div>
+<div class="tow-modes" role="radiogroup" aria-label="What do you want to do?">
+<label><input type="radio" name="mode" value="offer" checked><span>Check an offer</span></label>
+<label><input type="radio" name="mode" value="quote"><span>Price a tow</span></label>
+</div>
+<div class="ticket-fields">
+<label class="f full" data-offer-only>Offered payment ($)<input name="payment" inputmode="decimal" autocomplete="off" aria-describedby="payment-hint"><small class="f-hint" id="payment-hint">Total for the job, before any percentage fee.</small></label>
+<div class="f full miles-box">
+<div data-miles="total"><label class="f">Total miles<input name="miles" inputmode="decimal" autocomplete="off" aria-describedby="miles-hint"></label></div>
+<fieldset class="legs" data-miles="legs" hidden><legend class="f">Miles by leg</legend>
+<label class="f">To pickup<input name="legPickup" inputmode="decimal" autocomplete="off"></label>
+<label class="f">Loaded<input name="legLoaded" inputmode="decimal" autocomplete="off"></label>
+<label class="f">Return<input name="legReturn" inputmode="decimal" autocomplete="off"></label>
+<p class="f-hint legs-sum" data-legs-sum></p>
+</fieldset>
+<small class="f-hint" id="miles-hint">Every mile: to pickup, loaded, and back or on to the next call. <button type="button" class="linkish" data-miles-toggle>Split into legs</button></small>
+</div>
+<label class="f">Total minutes<input name="minutes" inputmode="numeric" autocomplete="off" aria-describedby="min-hint"></label>
+<label class="f">Tolls, one-off ($)<input name="extras" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<small class="f-hint full" id="min-hint">Minutes from leaving for pickup until you're free again: driving, hooking up, waiting and drop-off.</small>
+</div>
+<div class="tow-costs">
+<div class="tow-costs-head"><strong>YOUR COSTS</strong><span data-profile-status>Not saved</span></div>
+<div class="ticket-fields">
+<label class="f">Fuel ($/gal)<input name="fuelPrice" inputmode="decimal" autocomplete="off"></label>
+<label class="f">Truck MPG<input name="mpg" inputmode="decimal" autocomplete="off"></label>
+<label class="f">Maintenance ($/mi)<input name="maintenance" inputmode="decimal" placeholder="0" autocomplete="off" aria-describedby="maint-hint"></label>
+<label class="f">Target ($/job hour)<input name="target" inputmode="decimal" autocomplete="off" aria-describedby="target-hint"></label>
+<small class="f-hint full" id="maint-hint">Maintenance: tires, brakes, oil and repairs set aside per mile.</small>
+<small class="f-hint full" id="target-hint">Target: dollars you want left for each hour the job takes, after the costs you enter.</small>
+<details class="extra full" data-more><summary>More costs <span>driver pay, overhead, fees</span></summary>
+<div class="extra-fields three">
+<label class="f">Driver ($/hr)<input name="labor" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Overhead ($/job)<input name="overhead" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Fee (%)<input name="feePct" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+</div>
+<p class="hint"><strong>Driver:</strong> what you pay a driver or helper per hour. If you drive yourself and your target is your pay, leave this at 0: entering your pay here too counts it twice. With a driver cost entered, the target is what's left after paying them.</p>
+<p class="hint"><strong>Overhead:</strong> only the share of insurance, truck payment, phone and yard costs you assign to this one call.</p>
+<p class="hint"><strong>Fee:</strong> a motor club, app or dispatch percentage taken from the whole payment. If you already know the payout after deductions, enter that as the payment and leave the fee at 0.</p>
+</details>
+<div class="tow-profile full">
+<button type="button" class="btn btn-dark btn-sm" data-save>Save as my costs</button>
+<button type="button" class="btn btn-outline btn-sm" data-clear-profile hidden>Clear saved costs</button>
+<p class="f-hint" data-save-note>Saved only in this browser, on this device. Your scrap yard settings stay separate.</p>
+</div>
+</div>
+</div>
+<div class="tow-actions">
+<button type="button" class="btn btn-primary btn-sm" data-new-call>Start another call</button>
+<button type="button" class="btn btn-outline btn-sm" data-example>Load example</button>
+</div>
+</div>
+
+<div class="tow-result-col">
+<div class="ticket tow-result" id="tow-result" tabindex="-1">
+<div class="ticket-head"><strong>RESULT</strong><span data-result-caption>Example job</span></div>
+<div class="tow-errors" data-errors hidden><p><strong>To see a result:</strong></p><ul data-error-list></ul></div>
+<div data-results>
+<div class="ticket-total tow-total">
+<p class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Below your target</span></p>
+<div class="tow-headline" data-headline>Ask for $179.50</div>
+<p class="tow-sub" data-subline></p>
+</div>
+<div class="ticket-lines tow-lines">
+<div data-line="increase"><span>Increase needed</span><b data-out="increase"></b></div>
+<div data-line="left"><span data-out="leftLabel">Left at offer</span><b data-out="left"></b></div>
+<div data-line="perHour"><span>Left per hour</span><b data-out="perHour"></b></div>
+<div data-line="minQuote"><span>Minimum for your target</span><b data-out="minQuote"></b></div>
+<div data-line="costs"><span>Estimated job costs</span><b data-out="costs"></b></div>
+<div data-line="breakEven"><span>Break-even price</span><b data-out="breakEven"></b></div>
+<div data-line="wait" class="wait"><span>Extra wait before you fall below target</span><b data-out="wait"></b></div>
+</div>
+<details class="tow-breakdown" data-breakdown open><summary>Cost breakdown</summary>
+<div class="ticket-lines">
+<div class="sub"><span data-out="fuelLabel">Fuel</span><span data-out="fuel"></span></div>
+<div class="sub"><span data-out="maintLabel">Maintenance</span><span data-out="maint"></span></div>
+<div class="sub" data-line="extras"><span>Tolls and one-off</span><span data-out="extras"></span></div>
+<div class="sub" data-line="labor"><span data-out="laborLabel">Driver</span><span data-out="labor"></span></div>
+<div class="sub" data-line="overhead"><span>Overhead for this call</span><span data-out="overhead"></span></div>
+<div class="sub" data-line="fee"><span data-out="feeLabel">Fee</span><span data-out="fee"></span></div>
+<div class="sub" data-line="target"><span data-out="targetLabel">Your target</span><span data-out="target"></span></div>
+</div>
+</details>
+<p class="tow-included" data-included></p>
+<p class="tow-assume" data-wait-note hidden>Extra wait assumes the payment, miles and tolls stay the same, and leaves out idling fuel and any paid waiting time.</p>
+</div>
+<p class="fine tow-fine">Estimates before tax. Not advice to accept or decline a call.</p>
+</div>
+</div>
+<p class="hp" aria-live="polite" data-announce></p>
+<a class="tow-bar" href="#tow-result" data-bar aria-hidden="true" tabindex="-1"><span data-bar-status></span><b data-bar-value></b><span class="tow-bar-more">Details</span></a>
+</form>
+</section>
+<div class="ticks" aria-hidden="true"></div>
+<section class="wrap section prose">
+<h2>How the calculator works</h2>
+<p>One calculation answers both questions. It adds up what the job costs you, then compares the payment with that cost and with the dollars you want for the time the job takes.</p>
+<ol>
+<li><strong>Job costs</strong> = miles × (fuel price ÷ MPG + maintenance per mile) + tolls and one-off costs + overhead for this call + driver cost × hours + any percentage fee.</li>
+<li><strong>Dollars left</strong> = payment − job costs. <strong>Left per hour</strong> divides that by the whole job time, not just the driving.</li>
+<li><strong>Break-even price</strong> covers the costs and nothing more.</li>
+<li><strong>Minimum for your target</strong> covers the costs plus your target for every hour of the job. In Check an offer, the gap between the offer and this number is the increase to ask for.</li>
+</ol>
+<h2>Worked example</h2>
+<p>A $175 offer. 10 miles to pickup, 25 loaded and 25 back: 60 miles in 120 minutes. Fuel is $3.80 a gallon, the truck gets 8 MPG, maintenance is set at $0.35 a mile, there's a $10 toll, and the target is $60 for each job hour.</p>
+<div class="table-box"><table class="data">
+<caption class="hp">Worked example for a $175 tow offer</caption>
+<tbody>
+<tr><td>Fuel (60 mi ÷ 8 MPG × $3.80)</td><td class="num">$28.50</td></tr>
+<tr><td>Maintenance (60 mi × $0.35)</td><td class="num">$21.00</td></tr>
+<tr><td>Toll</td><td class="num">$10.00</td></tr>
+<tr><td><strong>Estimated job costs</strong></td><td class="num"><strong>$59.50</strong></td></tr>
+<tr><td>Left at $175</td><td class="num">$115.50</td></tr>
+<tr><td>Left per hour (2 hours)</td><td class="num">$57.75</td></tr>
+<tr><td><strong>Minimum for $60/hour</strong></td><td class="num"><strong>$179.50</strong></td></tr>
+</tbody></table></div>
+<p>The offer covers its costs but falls $4.50 short of the target, so the calculator suggests asking for $179.50. At $200 the same job leaves $140.50, or $70.25 an hour, with room for about 20 more minutes of waiting before it drops below $60 an hour.</p>
+<h2>How empty miles change the price</h2>
+<p>Empty miles cost the same fuel and wear as loaded ones, and they take time. With the settings above, each mile costs $0.825 ($3.80 ÷ 8 + $0.35). If the pickup were 10 miles farther away, adding about 15 minutes, costs rise by $8.25 and the time at $60 an hour rises by $15. The minimum quote goes from $179.50 to $202.75. Count the drive to pickup and the drive back or on to the next call, not just the loaded leg.</p>
+<h2>Break-even versus your target</h2>
+<p>The break-even price ($59.50 in the example) only pays for fuel, wear and the costs you entered. Anything above it makes money. The minimum for your target ($179.50) is what it takes to also earn $60 for each hour the truck is tied up. An offer between the two isn't a loss, but it pays less for your time than you asked for. Whether to take it is your call.</p>
+<p>Estimates are before tax. Leave out costs you don't want counted, and the result says what it includes.</p>
+</section>
+<section id="faq">
+<div class="wrap narrow section">
+<p class="eyebrow">FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Common questions.</h2>
+<div class="faq">
+<details open><summary>What should I charge for a tow?</summary><p>Start from your costs for the whole trip, including the drive to pickup and back, then add what you want to earn for each hour the job takes. Price a tow mode does that and shows the minimum to quote.</p></details>
+<details><summary>Should I count the miles to pickup?</summary><p>Yes. Fuel and wear don't care whether the truck is loaded. Enter the total, or split it into to pickup, loaded and return legs.</p></details>
+<details><summary>I drive my own truck. Should I enter driver pay?</summary><p>Not if your hourly target is your pay. Entering it in both places counts your pay twice. If you pay a driver, enter their hourly cost, and the target becomes what's left after paying them.</p></details>
+<details><summary>How do I handle motor club or app fees?</summary><p>Enter the full payment and the fee percentage. If you already know the payout after their cut, enter that payout and leave the fee at 0 so it isn't taken twice.</p></details>
+<details><summary>Where are my costs saved?</summary><p>Only in this browser, and only when you press Save as my costs. They're never sent to us, and they're kept separate from your scrap yard settings.</p></details>
+</div>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I charge for a tow?", "acceptedAnswer": {"@type": "Answer", "text": "Start from your costs for the whole trip, including the drive to pickup and back, then add what you want to earn for each hour the job takes. Price a tow mode does that and shows the minimum to quote."}}, {"@type": "Question", "name": "Should I count the miles to pickup?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Fuel and wear don't care whether the truck is loaded. Enter the total, or split it into to pickup, loaded and return legs."}}, {"@type": "Question", "name": "I drive my own truck. Should I enter driver pay?", "acceptedAnswer": {"@type": "Answer", "text": "Not if your hourly target is your pay. Entering it in both places counts your pay twice. If you pay a driver, enter their hourly cost, and the target becomes what's left after paying them."}}, {"@type": "Question", "name": "How do I handle motor club or app fees?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the full payment and the fee percentage. If you already know the payout after their cut, enter that payout and leave the fee at 0 so it isn't taken twice."}}, {"@type": "Question", "name": "Where are my costs saved?", "acceptedAnswer": {"@type": "Answer", "text": "Only in this browser, and only when you press Save as my costs. They're never sent to us, and they're kept separate from your scrap yard settings."}}]}</script>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">Early access</p>
+<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<details class="extra full dark"><summary>Add details <span>optional</span></summary>
+<div class="extra-fields three">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f">State<input name="state" placeholder="Michigan" autocomplete="address-level1"></label>
+</div>
+</details>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope. <a href="/privacy/">Privacy</a></p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/tow-job-profit-calculator/">Tow job profit calculator</a>
+<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/privacy/">Privacy</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/tow-calc.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/tow-app.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
