@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salvage Auction Max Bid Calculator: Fees and Haul | TowScope</title>
+<meta name="description" content="Free salvage auction bid calculator. Work back from scrap or resale value through buyer premium, fees, tax and haul to the most you should bid.">
+<link rel="canonical" href="https://towscope.com/salvage-auction-bid-calculator/">
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="Salvage Auction Max Bid Calculator: Fees and Haul | TowScope">
+<meta property="og:description" content="Free salvage auction bid calculator. Work back from scrap or resale value through buyer premium, fees, tax and haul to the most you should bid.">
+<meta property="og:url" content="https://towscope.com/salvage-auction-bid-calculator/">
+<meta property="og:image" content="https://towscope.com/assets/img/og-salvage-auction-bid-calculator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Salvage Auction Max Bid Calculator on TowScope">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Salvage auction max bid calculator", "url": "https://towscope.com/salvage-auction-bid-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Works out the highest salvage auction bid that still leaves your profit after buyer premium, fees, tax, storage and haul.", "publisher": {"@type": "Organization", "name": "TowScope", "url": "https://towscope.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://towscope.com/"}, {"@type": "ListItem", "position": 2, "name": "Salvage auction max bid calculator", "item": "https://towscope.com/salvage-auction-bid-calculator/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<details class="nav-tools"><summary>All tools</summary><ul class="nav-menu"><li><a href="/junk-car-offer-calculator/"><b>Junk car offer calculator</b><span>The most to pay for a car after the haul and your profit.</span></a></li><li><a href="/scrap-yard-comparison/"><b>Scrap yard comparison</b><span>Which yard leaves you more once deductions and the drive are paid.</span></a></li><li><a href="/salvage-auction-bid-calculator/" aria-current="page"><b>Salvage auction max bid calculator</b><span>Your highest bid after buyer premium, fees, tax and haul.</span></a></li><li><a href="/tow-job-profit-calculator/"><b>Tow job profit calculator</b><span>Check a tow offer, or the least to quote for your hourly target.</span></a></li><li><a href="/vehicle-weight-lookup/"><b>Car weight lookup</b><span>Verified curb weights by year, make and model, with the source.</span></a></li><li><a href="/scrap-car-value-calculator/"><b>Scrap car value calculator</b><span>What the yard should pay: weight × your rate, any unit.</span></a></li><li><a href="/scrap-price-per-ton-converter/"><b>Scrap price per ton converter</b><span>Net ton, gross ton, hundredweight and pound, per car.</span></a></li></ul></details>
+<a href="/junk-car-offer-calculator/">Offer calculator</a>
+<a href="/scrap-yard-comparison/">Yard comparison</a>
+<a href="/vehicle-weight-lookup/">Weight lookup</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap page-hero">
+<p class="eyebrow" style="margin-bottom:16px">Free calculator · No signup required</p>
+<h1 class="display-1">Salvage auction max bid calculator</h1>
+<p class="lede">Know your ceiling before the lot opens. Enter what the car is worth to you, the auction's fees and your haul, and get the highest bid that still pays.</p>
+</section>
+<section class="wrap" style="padding-bottom:72px">
+<form class="auction" id="auction" data-auction novalidate aria-label="Salvage auction max bid calculator">
+<div class="ticket auction-inputs">
+<div class="ticket-head"><strong>BID TICKET</strong><span data-caption>Example</span></div>
+
+<div class="box-head"><strong>WHAT IT'S WORTH TO YOU</strong></div>
+<div class="tow-modes auction-modes" role="radiogroup" aria-label="What will you do with the car?">
+<label><input type="radio" name="proceedsMode" value="scrap" checked><span>Scrap it</span></label>
+<label><input type="radio" name="proceedsMode" value="resale"><span>Resell it</span></label>
+</div>
+<div class="ticket-fields">
+<label class="f" data-proceeds="scrap">Weight (lbs)<input name="weightLbs" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-proceeds="scrap">Yard rate ($)<input name="rate" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-proceeds="scrap">Rate unit<select name="unit"><option value="net_ton" selected>Net ton · 2,000 lb</option><option value="gross_ton">Gross ton · 2,240 lb</option><option value="cwt">Hundredweight · 100 lb</option><option value="lb">Pound</option></select></label>
+<label class="f" data-proceeds="scrap">Yard deductions ($)<input name="deductions" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<p class="f-hint full" data-proceeds="scrap">Need the weight? <a href="/vehicle-weight-lookup/">Look up the weight</a>. Not sure which yard? <a href="/scrap-yard-comparison/">Compare yards</a> by what you keep after the haul.</p>
+<label class="f" data-proceeds="resale" hidden>Expected sale price ($)<input name="expectedSale" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-proceeds="resale" hidden>Selling costs ($)<input name="sellingCosts" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<p class="f-hint full" data-proceeds="resale" hidden>Use a price you've seen similar cars actually sell for, not an asking price. Selling costs: listing fees, parts, cleanup, title work.</p>
+<label class="f full">Profit you need ($)<input name="profit" inputmode="decimal" autocomplete="off" aria-describedby="profit-hint"><small class="f-hint" id="profit-hint">What you want left after the car, every fee and the haul. Enter 0 to see break-even only.</small></label>
+</div>
+
+<div class="auction-section">
+<div class="box-head"><strong>AUCTION FEES</strong><span data-fee-status>Not saved</span></div>
+<div class="ticket-fields">
+<label class="f">Buyer premium (%)<input name="premiumPct" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Minimum buyer fee ($)<input name="premiumMin" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Flat fees ($)<input name="flatFees" inputmode="decimal" placeholder="0" autocomplete="off" aria-describedby="flat-hint"></label>
+<label class="f">Sales tax (%)<input name="taxPct" inputmode="decimal" placeholder="0" autocomplete="off" aria-describedby="tax-hint"></label>
+<small class="f-hint full" id="flat-hint">Flat fees: gate, internet bidding, title, environmental or loading fees that don't change with the bid.</small>
+<small class="f-hint full" id="tax-hint">Sales tax is worked out on the bid plus the buyer fee. If you buy with a resale or dealer exemption, enter 0.</small>
+<label class="f">Storage ($/day)<input name="storagePerDay" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Storage days<input name="storageDays" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f">Bid increment ($)<input name="increment" inputmode="decimal" placeholder="1" autocomplete="off" aria-describedby="inc-hint"></label>
+<label class="f">Cash budget ($)<input name="budget" inputmode="decimal" placeholder="optional" autocomplete="off" aria-describedby="budget-hint"></label>
+<small class="f-hint full" id="inc-hint">Bid increment: the step between bids at this auction. The max bid is always a whole step, rounded down.</small>
+<small class="f-hint full" id="budget-hint">Cash budget: the most you can spend in total, fees and haul included. Leave blank if cash isn't the limit.</small>
+<details class="extra full" data-tiers><summary>Tiered fee table <span>if the buyer fee goes by price bracket</span></summary>
+<p class="hint">Copy the brackets from the auction's own fee schedule. When any row is filled, it replaces the premium and minimum above.</p>
+<div class="auction-tiers" role="group" aria-label="Fee table">
+<span class="auction-tier-head" aria-hidden="true">Bid up to ($)</span><span class="auction-tier-head" aria-hidden="true">Buyer fee ($)</span>
+<label class="f"><span class="hp">Row 1 bid up to ($)</span><input name="tierUp0" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 1 buyer fee ($)</span><input name="tierFee0" inputmode="decimal" autocomplete="off"></label>
+<label class="f"><span class="hp">Row 2 bid up to ($)</span><input name="tierUp1" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 2 buyer fee ($)</span><input name="tierFee1" inputmode="decimal" autocomplete="off"></label>
+<label class="f"><span class="hp">Row 3 bid up to ($)</span><input name="tierUp2" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 3 buyer fee ($)</span><input name="tierFee2" inputmode="decimal" autocomplete="off"></label>
+<label class="f"><span class="hp">Row 4 bid up to ($)</span><input name="tierUp3" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 4 buyer fee ($)</span><input name="tierFee3" inputmode="decimal" autocomplete="off"></label>
+<label class="f"><span class="hp">Row 5 bid up to ($)</span><input name="tierUp4" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 5 buyer fee ($)</span><input name="tierFee4" inputmode="decimal" autocomplete="off"></label>
+<label class="f"><span class="hp">Row 6 bid up to ($)</span><input name="tierUp5" inputmode="decimal" autocomplete="off"></label><label class="f"><span class="hp">Row 6 buyer fee ($)</span><input name="tierFee5" inputmode="decimal" autocomplete="off"></label>
+</div>
+</details>
+<div class="auction-save full">
+<button type="button" class="btn btn-dark btn-sm" data-save-fees>Save fee settings</button>
+<button type="button" class="btn btn-outline btn-sm" data-clear-fees hidden>Clear saved fees</button>
+<p class="f-hint" data-fee-note>Saved only in this browser, on this device.</p>
+</div>
+</div>
+</div>
+
+<div class="auction-section">
+<div class="box-head"><strong>HAUL</strong><span data-truck-status></span></div>
+<div class="tow-modes auction-modes" role="radiogroup" aria-label="How do you want to enter the haul?">
+<label><input type="radio" name="haulMethod" value="direct" checked><span>Type the cost</span></label>
+<label><input type="radio" name="haulMethod" value="trip"><span>Work it out from miles</span></label>
+</div>
+<div class="ticket-fields">
+<label class="f full" data-haul="direct">Haul cost ($)<input name="haul" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f" data-haul="trip" hidden>Trip miles<input name="tripMiles" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-haul="trip" hidden>Trip minutes<input name="tripMinutes" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<small class="f-hint full" data-haul="trip" hidden>Count the whole trip: to the auction yard, loading, to your yard or lot, and back.</small>
+<label class="f" data-haul="trip" hidden>Fuel ($/gal)<input name="fuelPrice" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-haul="trip" hidden>Truck MPG<input name="mpg" inputmode="decimal" autocomplete="off"></label>
+<label class="f" data-haul="trip" hidden>Maintenance ($/mi)<input name="maintenance" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<label class="f" data-haul="trip" hidden>Your time or driver ($/hr)<input name="labor" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+<div class="auction-save full" data-haul="trip" hidden>
+<button type="button" class="btn btn-dark btn-sm" data-save-truck>Save truck costs</button>
+<p class="f-hint" data-truck-note>Saving updates the truck costs shared with the tow job profit calculator, in this browser only. Your hourly target, overhead and fees there stay as they are.</p>
+</div>
+<p class="f-hint full transport-link">Not sure what the haul costs? Work out a haul with the <a href="/tow-job-profit-calculator/">tow job profit calculator</a>.</p>
+</div>
+</div>
+
+<div class="tool-actions">
+<button type="button" class="btn btn-outline btn-sm" data-example>Load example</button>
+<button type="button" class="btn btn-outline btn-sm" data-print>Print results</button>
+</div>
+</div>
+
+<div class="auction-result-col">
+<div class="ticket auction-result" id="auction-result" tabindex="-1">
+<div class="ticket-head"><strong>RESULT</strong><span data-result-caption>Example</span></div>
+<p class="print-only" data-print-date></p>
+<div class="tow-errors" data-errors hidden><p><strong>To see a result:</strong></p><ul data-error-list></ul></div>
+<div data-results>
+<div class="ticket-total auction-total">
+<p class="auction-status" data-status></p>
+<div class="auction-headline" data-headline></div>
+<p class="tow-sub" data-subline></p>
+</div>
+<div class="ticket-lines auction-lines">
+<div><span>Max bid for your profit</span><b data-out="profitCeiling"></b></div>
+<div><span>Walk-away bid (break-even)</span><b data-out="absoluteLimit"></b></div>
+<div data-line="cash"><span>Cash budget allows up to</span><b data-out="cashCeiling"></b></div>
+<div class="sub"><span data-out="proceedsLabel">Expected proceeds</span><span data-out="proceeds"></span></div>
+</div>
+<details class="sens-box auction-inv-box" open><summary data-out="invoiceTitle">Invoice at your max bid</summary>
+<div class="table-box"><table class="sens auction-inv">
+<caption class="hp">Estimated invoice at the max bid and one increment higher</caption>
+<thead><tr><th scope="col">Line</th><th scope="col" class="num" data-out="colMax">Max bid</th><th scope="col" class="num" data-out="colNext">Next bid</th></tr></thead>
+<tbody data-invoice></tbody>
+</table></div>
+</details>
+<p class="result-note" data-provisional hidden></p>
+<details class="sens-box" open><summary>What changes the max bid</summary>
+<div class="table-box"><table class="sens">
+<caption class="hp">Max bid under different assumptions</caption>
+<thead><tr><th scope="col">If</th><th scope="col" class="num">Max bid</th><th scope="col" class="num">Change</th></tr></thead>
+<tbody data-sens></tbody>
+</table></div>
+</details>
+<details class="math-box"><summary>Show the math</summary>
+<ul class="math" data-math></ul>
+</details>
+<p class="next-step">Won the car? Plan the drop-off with the <a href="/scrap-yard-comparison/">scrap yard comparison</a>.</p>
+</div>
+<p class="fine tow-fine">Estimate only, not a guarantee. Check the auction's current fee schedule and terms before you bid.</p>
+</div>
+</div>
+<p class="hp" aria-live="polite" data-announce></p>
+</form>
+</section>
+<div class="ticks" aria-hidden="true"></div>
+<section class="wrap section prose">
+<h2>How the max bid is worked out</h2>
+<ol>
+<li><strong>Proceeds</strong> are what the car brings in. For scrap: weight × your yard's rate per pound, minus yard deductions. For resale: the price you expect, minus your selling costs.</li>
+<li><strong>Total cost</strong> at a bid = the bid + the buyer fee + sales tax on both + flat fees + storage + haul.</li>
+<li><strong>Max bid for your profit</strong> is the highest bid, in whole increments, where proceeds − total cost still leaves the profit you need.</li>
+<li><strong>Walk-away bid</strong> is the same search with a profit of zero. Above it, the car loses money.</li>
+<li><strong>Cash limit</strong>, if you enter a budget, is the highest bid where the total cost fits the budget. The max bid is the lower of the profit and cash limits, and the result says which one is holding you back.</li>
+</ol>
+<figure class="photo"><picture><source type="image/avif" srcset="/assets/img/salvage-cars-in-yard-480.avif 480w, /assets/img/salvage-cars-in-yard-760.avif 760w, /assets/img/salvage-cars-in-yard-1140.avif 1140w" sizes="(max-width: 808px) calc(100vw - 48px), 760px"><source type="image/webp" srcset="/assets/img/salvage-cars-in-yard-480.webp 480w, /assets/img/salvage-cars-in-yard-760.webp 760w, /assets/img/salvage-cars-in-yard-1140.webp 1140w" sizes="(max-width: 808px) calc(100vw - 48px), 760px"><img src="/assets/img/salvage-cars-in-yard-760.jpg" width="760" height="428" alt="Older cars waiting in a car breaker's yard" loading="lazy" decoding="async"></picture><figcaption>At auction, the hammer price is only part of the bill. <span>Photo: Guillaume Vachey, <a href="/privacy/#image-credits">CC0</a>.</span></figcaption></figure>
+<h2>Worked example</h2>
+<p>A pickup to scrap: 4,200 lb at $220 a net ton, with a $12 yard deduction. You want $100 profit. The auction charges a 12.5% buyer premium with a $60 minimum, $85 in flat gate and online fees, bids go up in $25 steps, and the haul costs $45. You have $400 to spend.</p>
+<div class="table-box"><table class="data">
+<caption class="hp">Worked example for a scrap pickup at a salvage auction</caption>
+<tbody>
+<tr><td>Scrap value (4,200 lb × $220 ÷ 2,000)</td><td class="num">$462.00</td></tr>
+<tr><td>Yard deduction</td><td class="num">−$12.00</td></tr>
+<tr><td><strong>Proceeds</strong></td><td class="num"><strong>$450.00</strong></td></tr>
+<tr><td>Winning bid</td><td class="num">$150.00</td></tr>
+<tr><td>Buyer fee (12.5% is $18.75, so the $60 minimum applies)</td><td class="num">$60.00</td></tr>
+<tr><td>Flat fees</td><td class="num">$85.00</td></tr>
+<tr><td>Haul</td><td class="num">$45.00</td></tr>
+<tr><td><strong>Total cost</strong></td><td class="num"><strong>$340.00</strong></td></tr>
+<tr><td><strong>Profit at $150</strong></td><td class="num"><strong>$110.00</strong></td></tr>
+</tbody></table></div>
+<p>One more step, to $175, still has a $60 fee, so the total rises to $365 and profit falls to $85, below the $100 you need. The max bid is $150. The cash limit would allow $200 and the walk-away bid is $250, so here the profit target is what holds you back.</p>
+<h2>Why a 10% premium means dividing by 1.10</h2>
+<p>A buyer premium is charged on the winning bid, not on your budget. Say you can put $770 toward the bid and its 10% premium. Taking 10% off $770 gives $693, which leaves money on the table. The bid and premium together are 1.10 times the bid, so the right answer is $770 ÷ 1.10 = $700: a $700 bid plus a $70 premium is exactly $770. Sales tax on the bid and fee works the same way, so the calculator searches the actual invoice at each step instead of subtracting percentages.</p>
+<h2>Profit limit or cash limit</h2>
+<p>Two different things can cap a bid. The profit limit comes from what the car is worth to you. The cash limit comes from what's in your account today, including fees and the haul you pay before the yard pays you. If the cash limit is lower, the car may be a good deal you can't fund this week. If the profit limit is lower, more cash won't make the deal better.</p>
+<h2>Check the next bid and the fee brackets</h2>
+<p>Bids move in steps, so the calculator shows the invoice at your max bid and one step above it. That's the bid you'll be tempted by when the lot is live. Online salvage auctions such as Copart and IAA publish buyer fees as brackets by sale price, and a fee can jump when a bid crosses into the next bracket. Copy the current brackets from the auction's own schedule into the fee table. If your bid runs past the last row you entered, the result is marked provisional.</p>
+<h2>Scrap it or resell it</h2>
+<p>For a car headed to the shredder, proceeds come from the weight and the rate your yard pays you, so a wrong weight changes the max bid directly. The table under the result shows how much 200 lb lighter costs. For a car you'll fix or part out, use what similar cars have actually sold for and count the work and parts as selling costs. If it's close, run both and bid on the lower one.</p>
+</section>
+<section class="wrap related-tools" aria-labelledby="rel-h"><h2 id="rel-h">Use it with</h2><div class="rel-grid"><a class="rel" href="/scrap-yard-comparison/"><b>Scrap yard comparison</b><span>Which yard leaves you more once deductions and the drive are paid.</span></a><a class="rel" href="/junk-car-offer-calculator/"><b>Junk car offer calculator</b><span>The most to pay for a car after the haul and your profit.</span></a><a class="rel" href="/tow-job-profit-calculator/"><b>Tow job profit calculator</b><span>Check a tow offer, or the least to quote for your hourly target.</span></a></div></section>
+<section id="faq">
+<div class="wrap narrow section">
+<p class="eyebrow">FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Common questions.</h2>
+<div class="faq">
+<details open><summary>What's the most I should bid on a salvage car?</summary><p>Work back from what the car will bring in. Take off the flat fees, storage, haul and the profit you need, then allow for the buyer premium and tax being charged on the bid itself. The highest bid increment that still leaves your profit is your max bid.</p></details>
+<details><summary>Is the buyer premium taken out of my bid?</summary><p>No. It's added on top of the winning bid, so a $700 bid with a 10% premium costs $770 before other fees. That's why the calculator divides by 1.10 instead of subtracting 10%.</p></details>
+<details><summary>Should I count the haul and storage?</summary><p>Yes. You pay them whether the car turns out well or not, and storage grows every day the car sits. Type the haul cost, or work it out from trip miles and your truck costs.</p></details>
+<details><summary>What if the auction charges fees by price bracket?</summary><p>Open the tiered fee table and copy the brackets from the auction's current schedule. The calculator uses the fee for whichever bracket each bid falls in, and marks the result provisional if a bid runs past your last row.</p></details>
+<details><summary>Are my fees and truck costs saved anywhere?</summary><p>Only in this browser, and only when you press a Save button. Nothing you enter is sent to us.</p></details>
+</div>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What's the most I should bid on a salvage car?", "acceptedAnswer": {"@type": "Answer", "text": "Work back from what the car will bring in. Take off the flat fees, storage, haul and the profit you need, then allow for the buyer premium and tax being charged on the bid itself. The highest bid increment that still leaves your profit is your max bid."}}, {"@type": "Question", "name": "Is the buyer premium taken out of my bid?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's added on top of the winning bid, so a $700 bid with a 10% premium costs $770 before other fees. That's why the calculator divides by 1.10 instead of subtracting 10%."}}, {"@type": "Question", "name": "Should I count the haul and storage?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You pay them whether the car turns out well or not, and storage grows every day the car sits. Type the haul cost, or work it out from trip miles and your truck costs."}}, {"@type": "Question", "name": "What if the auction charges fees by price bracket?", "acceptedAnswer": {"@type": "Answer", "text": "Open the tiered fee table and copy the brackets from the auction's current schedule. The calculator uses the fee for whichever bracket each bid falls in, and marks the result provisional if a bid runs past your last row."}}, {"@type": "Question", "name": "Are my fees and truck costs saved anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Only in this browser, and only when you press a Save button. Nothing you enter is sent to us."}}]}</script>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">Early access</p>
+<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<details class="extra full dark"><summary>Add details <span>optional</span></summary>
+<div class="extra-fields three">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f">State<input name="state" placeholder="Michigan" autocomplete="address-level1"></label>
+</div>
+</details>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope. <a href="/privacy/">Privacy</a></p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-yard-comparison/">Scrap yard comparison</a>
+<a href="/salvage-auction-bid-calculator/">Salvage auction max bid calculator</a>
+<a href="/tow-job-profit-calculator/">Tow job profit calculator</a>
+<a href="/vehicle-weight-lookup/">Car weight lookup</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/scrap-price-per-ton-converter/">Scrap price per ton converter</a>
+<a href="/privacy/">Privacy</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/exact.js" defer></script>
+<script src="/assets/auction-calc.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/kit.js" defer></script>
+<script src="/assets/auction-app.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

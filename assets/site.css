@@ -1,3 +1,10 @@
+/* Self-hosted fonts (SIL Open Font License 1.1, see /assets/fonts/LICENSE.md). Latin subset. */
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url(/assets/fonts/barlow-condensed-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url(/assets/fonts/barlow-condensed-800-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(/assets/fonts/ibm-plex-mono-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url(/assets/fonts/ibm-plex-mono-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url(/assets/fonts/ibm-plex-mono-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/assets/fonts/inter-latin-var.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 /* TowScope — "Scale Ticket" design. Charcoal, white, safety orange. */
 :root {
   --ink: #16181A;
@@ -354,3 +361,157 @@ table.data td.num { text-align: right; }
 .conv-table .ticket-lines { border-top: 0; padding-top: 8px; }
 .ticket .f-hint a { color: var(--orange-dark); font-weight: 600; }
 @media (max-width: 560px) { .conv-target { margin: 14px 18px 0; } .conv-table-head { margin-left: 18px; } }
+
+/* v5: shared tool features (handoff, sensitivity, formulas, next step, print) */
+.handoff { background: #FFE6D6; color: var(--ink); border: 2px solid var(--orange-dark); border-radius: 6px; padding: 16px 18px; margin: 0 0 20px; }
+.handoff:focus { outline: 3px solid var(--orange); outline-offset: 2px; }
+.handoff-title { margin: 0 0 10px; font-weight: 700; }
+.handoff.done .handoff-title { margin: 0; font-weight: 600; }
+.handoff dl { margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 16px; }
+.handoff dt { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dark-text-3); }
+.handoff dd { margin: 2px 0 0; font: 700 17px var(--mono); }
+.handoff-note { margin: 0 0 12px; font-size: 14px; color: var(--dark-text-2); }
+.handoff-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.tool-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; padding: 18px 24px; background: #FFE6D6; border-radius: 0 0 4px 4px; }
+.box-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; padding: 18px 24px 0; }
+.box-head strong { font: 700 15px var(--mono); letter-spacing: .1em; }
+.box-head span { font: 500 13px var(--mono); color: var(--dark-text-3); }
+.sens-box, .math-box { margin: 0 24px; border-top: 2px dashed var(--paper-line); }
+.sens-box > summary, .math-box > summary { cursor: pointer; list-style: none; padding: 14px 0; font: 700 15px var(--body); display: flex; gap: 10px; align-items: center; min-height: 48px; box-sizing: border-box; }
+.sens-box > summary::-webkit-details-marker, .math-box > summary::-webkit-details-marker { display: none; }
+.sens-box > summary::before, .math-box > summary::before { content: "+"; font: 700 18px/1 var(--mono); color: var(--orange-dark); width: 14px; }
+.sens-box[open] > summary::before, .math-box[open] > summary::before { content: "−"; }
+table.sens { width: 100%; border-collapse: collapse; font: 500 15px var(--mono); font-variant-numeric: tabular-nums; margin-bottom: 14px; }
+table.sens th, table.sens td { padding: 8px 0; border-bottom: 1px solid var(--paper-line); text-align: left; vertical-align: top; }
+table.sens thead th { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dark-text-3); }
+table.sens tbody th { font-weight: 500; padding-right: 10px; }
+table.sens tbody th small { display: block; font: 400 12px var(--body); color: var(--dark-text-3); }
+table.sens td.num, table.sens th.num { text-align: right; white-space: nowrap; padding-left: 10px; }
+table.sens tr.base th, table.sens tr.base td { font-weight: 700; }
+table.sens .delta.down { color: #8C1D18; }
+table.sens .delta.up { color: #1D6B35; }
+.math { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 8px; font: 500 14px/1.5 var(--mono); color: var(--dark-text-2); }
+.math b { color: var(--ink); }
+.next-step { margin: 0 24px 16px; padding: 14px 16px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; font-size: 15px; }
+.next-step a { color: var(--orange-dark); font-weight: 700; }
+.result-note { margin: 0 24px 12px; font-size: 14px; color: var(--dark-text-2); }
+.print-only { display: none; }
+@media (max-width: 560px) {
+  .tool-actions, .box-head { padding-left: 18px; padding-right: 18px; }
+  .sens-box, .math-box, .next-step, .result-note { margin-left: 18px; margin-right: 18px; }
+}
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  .site-header nav, .site-footer nav, .skip, .ticks, #join, #request, #faq, .side-tools, .ticket-cta, .tool-actions, .tow-actions, .tow-bar, .handoff, .no-print, .prose, .page-hero .lede, .eyebrow { display: none !important; }
+  .site-header, .site-footer { border: 0; }
+  .page-hero { padding: 0 0 8pt; }
+  .page-hero .display-1 { font-size: 26pt; color: #000; }
+  .ticket { box-shadow: none; border: 1px solid #888; break-inside: avoid; }
+  .ticket-total { background: #fff !important; color: #000 !important; border-top: 2px solid #000; }
+  .ticket-total *, .tow-total .status { color: #000 !important; }
+  .f input, .f select { border: 1px solid #888 !important; height: auto; padding: 4px 6px; font-size: 12pt; }
+  .tow, .yard, .auction { display: block !important; }
+  .tow-result-col, .yard-result-col, .auction-result-col { position: static !important; margin-top: 12pt; }
+  .print-only { display: block !important; font: 500 10pt var(--mono); color: #333; margin: 6pt 0; }
+  a { color: #000; text-decoration: none; }
+}
+
+/* v5: salvage auction max bid calculator */
+.auction { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 32px; align-items: start; }
+.auction .ticket { flex: none; }
+.auction-result-col { position: sticky; top: 16px; }
+.auction-modes { margin-top: 14px; }
+.auction-section { border-top: 2px dashed var(--paper-line); }
+.auction-section .tow-modes { margin-top: 14px; }
+.auction-save { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.auction-save .f-hint { flex: 1 1 100%; }
+.auction-tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; padding: 0 16px 14px; }
+.auction-tier-head { font: 600 12px var(--body); letter-spacing: .06em; text-transform: uppercase; color: #4A4F55; }
+.auction-tiers .f input { height: 44px; font-size: 17px; }
+.auction-status { margin: 0 0 6px; font: 700 14px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--orange); }
+.auction-total.s-ok .auction-status { color: #7FDB98; }
+.auction-total.s-warn .auction-status { color: #FFC266; }
+.auction-total.s-no .auction-status { color: #FF8A80; }
+.auction-headline { font: 700 clamp(34px, 5.4vw, 48px)/1.1 var(--mono); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.auction-lines { border-top: 0; font-variant-numeric: tabular-nums; }
+table.auction-inv td.auction-short { color: #8C1D18; }
+table.auction-inv thead th.num { text-align: right; }
+@media (max-width: 899px) {
+  .auction { grid-template-columns: 1fr; gap: 24px; }
+  .auction-result-col { position: static; }
+}
+@media (max-width: 560px) {
+  .auction-tiers { padding: 0 16px 14px; }
+}
+
+/* v5: scrap yard comparison */
+.yard { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.yard .ticket { flex: none; }
+.yard-result-col { position: sticky; top: 16px; }
+.yard-list { border-top: 2px dashed var(--paper-line); padding: 18px 24px; display: grid; gap: 16px; }
+.yard-card { margin: 0; padding: 0; border: 2px solid var(--ink); border-radius: 6px; background: #FBFAF6; min-width: 0; }
+.yard-card legend { display: flex; gap: 12px; align-items: baseline; margin-left: 12px; padding: 0 8px; font: 700 15px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.yard-card .ticket-fields { padding: 10px 16px 16px; }
+.yard-pricing { margin: 0; }
+.yard-pricing span { font-size: 14px; min-height: 44px; }
+.yard-add, .yard-save { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.yard-add .f-hint, .yard-save .f-hint { flex: 1 1 220px; }
+.yard-truck { border-top: 2px dashed var(--paper-line); }
+.yard-status { margin: 0 0 6px; font: 700 14px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #7FDB98; }
+.yard-total.s-tie .yard-status { color: #FFC266; }
+.yard-headline { font: 700 clamp(28px, 4.2vw, 40px)/1.15 var(--mono); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.yard-table-box { margin: 0 24px; padding-top: 6px; }
+table.yard-compare thead th { text-align: right; font: 700 13px var(--mono); color: var(--ink); text-transform: none; letter-spacing: 0; }
+table.yard-compare thead th.win, table.yard-compare td.win { background: #FFE6D6; }
+table.yard-compare thead th.win::after { content: " ★"; color: var(--orange-dark); }
+table.yard-compare td.num, table.yard-compare th.num { padding-left: 8px; padding-right: 8px; }
+table.yard-compare tr.muted-row th, table.yard-compare tr.muted-row td { color: var(--dark-text-3); font-size: 13px; }
+table.yard-compare tr.total-row th, table.yard-compare tr.total-row td { font-weight: 700; border-top: 2px solid var(--ink); }
+table.yard-compare tr.key-row th, table.yard-compare tr.key-row td { font-weight: 700; color: var(--ink); }
+.yard-reverse, .yard-warn { margin: 0 24px 14px; }
+.yard-label { margin: 6px 0 6px; font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dark-text-3); }
+.yard-reverse ul, .yard-warn ul { margin: 0; padding-left: 1.1em; font-size: 15px; display: grid; gap: 6px; }
+.yard-warn { background: #FFF3CC; border-left: 4px solid #B7791F; padding: 10px 14px; border-radius: 0 6px 6px 0; }
+.yard-warn ul { padding-left: 1em; }
+table.yard-sens td.flip { color: #8C1D18; font-weight: 700; }
+.yard-next { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.yard-next p { margin: 0; flex: 1 1 100%; font-size: 14px; color: var(--dark-text-2); }
+@media (max-width: 899px) {
+  .yard { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .yard-result-col { position: static; }
+}
+@media (max-width: 560px) {
+  .yard-list { padding: 16px 18px; }
+  .yard-card .ticket-fields { padding: 8px 12px 14px; }
+  .yard-table-box, .yard-reverse, .yard-warn { margin-left: 18px; margin-right: 18px; }
+  table.yard-compare { font-size: 13px; }
+}
+
+/* v6: site nav menu, photos, related tools */
+.nav-tools { position: relative; }
+.nav-tools > summary { list-style: none; cursor: pointer; color: #D5D8DB; padding: 10px 0; display: flex; align-items: center; gap: 6px; }
+.nav-tools > summary::-webkit-details-marker { display: none; }
+.nav-tools > summary::after { content: "▾"; color: var(--orange); font-size: 13px; }
+.nav-tools[open] > summary, .nav-tools > summary:hover { color: var(--orange); }
+.nav-menu { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; width: 340px; margin: 0; padding: 8px; list-style: none; background: var(--ink-2); border: 2px solid var(--line-2); border-top: 3px solid var(--orange); border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.5); }
+.nav-menu a { display: block; padding: 10px 12px !important; border-radius: 4px; text-decoration: none; }
+.nav-menu a:hover, .nav-menu a:focus-visible { background: #2A2E32; }
+.nav-menu b { display: block; color: var(--text); font-size: 15px; }
+.nav-menu span { display: block; color: var(--text-3); font-size: 13px; font-weight: 500; }
+.nav-menu a[aria-current="page"] b { color: var(--orange); }
+@media (max-width: 560px) { .nav-menu { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; max-height: calc(100vh - 80px); overflow: auto; } }
+figure.photo { margin: 40px 0; }
+figure.photo img { width: 100%; height: auto; border-radius: 4px; background: #2B1A10; }
+figure.photo figcaption { margin-top: 10px; font-size: 15px; color: var(--text-2); }
+figure.photo figcaption span { display: block; font: 500 12px var(--mono); color: var(--text-3); margin-top: 4px; }
+figure.photo figcaption a { color: var(--text-3); }
+.related-tools { padding-top: 8px; padding-bottom: 72px; }
+.related-tools h2 { margin: 0 0 16px; font: 600 14px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--text-3); }
+.rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.rel { display: block; border: 2px solid var(--line-2); border-top: 6px solid var(--orange); border-radius: 6px; padding: 18px 20px; text-decoration: none; }
+.rel:hover { border-color: var(--orange); }
+.rel b { display: block; color: var(--text); font-size: 18px; }
+.rel span { display: block; margin-top: 4px; color: var(--text-2); font-size: 15px; }
+.rel b::after { content: " →"; color: var(--orange); }
+@media print { figure.photo, .related-tools { display: none !important; } }

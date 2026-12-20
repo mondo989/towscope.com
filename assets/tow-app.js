@@ -158,7 +158,15 @@
     ui.barValue.textContent = "Fill in the job";
   }
 
+  // Other scripts (tow-extras.js) listen for "tow:render" to add the what-if
+  // table and the transfer buttons without touching this file's logic.
   function render() {
+    var r = renderCore();
+    try { document.dispatchEvent(new CustomEvent("tow:render", { detail: { result: r, inputs: readInputs() } })); } catch (e) {}
+    return r;
+  }
+
+  function renderCore() {
     var r = Calc.calculate(readInputs());
     state.lastResult = r;
     COST_FIELDS.concat(JOB_FIELDS).forEach(function (k) { var el = field(k); if (el) el.removeAttribute("aria-invalid"); });

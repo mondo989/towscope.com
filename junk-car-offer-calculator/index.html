@@ -12,12 +12,16 @@
 <meta property="og:title" content="Junk Car Offer Calculator: work out your maximum offer | TowScope">
 <meta property="og:description" content="Free junk car offer calculator for scrap buyers and tow operators. Enter the weight, your yard rate, hauling and target profit to get the most you should pay.">
 <meta property="og:url" content="https://towscope.com/junk-car-offer-calculator/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://towscope.com/assets/img/og-junk-car-offer-calculator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Junk Car Offer Calculator on TowScope">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="/assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Junk car offer calculator", "url": "https://towscope.com/junk-car-offer-calculator/", "description": "Free junk car offer calculator for scrap buyers and tow operators. Enter the weight, your yard rate, hauling and target profit to get the most you should pay.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://towscope.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TowScope", "item": "https://towscope.com/"}, {"@type": "ListItem", "position": 2, "name": "Junk car offer calculator", "item": "https://towscope.com/junk-car-offer-calculator/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,12 +29,10 @@
 <div class="wrap">
 <a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
 <nav class="nav" aria-label="Main">
+<details class="nav-tools"><summary>All tools</summary><ul class="nav-menu"><li><a href="/junk-car-offer-calculator/" aria-current="page"><b>Junk car offer calculator</b><span>The most to pay for a car after the haul and your profit.</span></a></li><li><a href="/scrap-yard-comparison/"><b>Scrap yard comparison</b><span>Which yard leaves you more once deductions and the drive are paid.</span></a></li><li><a href="/salvage-auction-bid-calculator/"><b>Salvage auction max bid calculator</b><span>Your highest bid after buyer premium, fees, tax and haul.</span></a></li><li><a href="/tow-job-profit-calculator/"><b>Tow job profit calculator</b><span>Check a tow offer, or the least to quote for your hourly target.</span></a></li><li><a href="/vehicle-weight-lookup/"><b>Car weight lookup</b><span>Verified curb weights by year, make and model, with the source.</span></a></li><li><a href="/scrap-car-value-calculator/"><b>Scrap car value calculator</b><span>What the yard should pay: weight × your rate, any unit.</span></a></li><li><a href="/scrap-price-per-ton-converter/"><b>Scrap price per ton converter</b><span>Net ton, gross ton, hundredweight and pound, per car.</span></a></li></ul></details>
 <a href="/junk-car-offer-calculator/" aria-current="page">Offer calculator</a>
-<a href="/scrap-car-value-calculator/">Scrap value</a>
-<a href="/tow-job-profit-calculator/">Tow job profit</a>
+<a href="/scrap-yard-comparison/">Yard comparison</a>
 <a href="/vehicle-weight-lookup/">Weight lookup</a>
-<a href="/scrap-price-per-ton-converter/">Ton converter</a>
-<a href="/#faq">FAQ</a>
 <a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
 </nav>
 </div>
@@ -42,7 +44,7 @@
 <p class="lede">Work out the most you should pay for a junk car, from your own yard rate, hauling cost and the profit you want to keep.</p>
 </section>
 <section class="wrap calc-solo" style="padding-bottom:72px">
-<form class="ticket" id="calc" data-calc data-remember aria-labelledby="calc-title" novalidate>
+<form class="ticket" id="calc" data-calc data-remember data-accept-handoff aria-labelledby="calc-title" novalidate>
 <div class="ticket-head"><strong id="calc-title">OFFER TICKET</strong><span data-caption>Example calculation</span></div>
 <div class="ticket-fields">
 <label class="f">Weight (lbs)<input name="weightLbs" inputmode="decimal" value="3500" autocomplete="off"></label>
@@ -75,13 +77,25 @@
 <div data-show="ask" hidden><div class="at-ask">Profit at seller's ask: <strong data-out="atAsk"></strong></div></div>
 <p class="fine">Estimate. Your yard's grading and scale weight decide the final payout.</p>
 </div>
+<p class="print-only" data-print-date style="margin:0 24px"></p>
+<details class="sens-box" open><summary>What changes the answer</summary>
+<div class="table-box"><table class="sens">
+<caption class="hp">How the result moves if one thing changes</caption>
+<thead><tr><th scope="col">If</th><th scope="col" class="num" data-sens-col>Max offer</th><th scope="col" class="num">Change</th></tr></thead>
+<tbody data-sens></tbody>
+</table></div>
+</details>
+<p class="next-step no-print">Two yards in mind? <a href="/scrap-yard-comparison/" data-track="offer_to_yards">Compare them by what you keep after the haul</a>. Buying at auction? Use the <a href="/salvage-auction-bid-calculator/" data-track="offer_to_auction">salvage auction max bid calculator</a>.</p>
+<div class="tool-actions" style="border-radius:0">
+<button type="button" class="btn btn-outline btn-sm" data-print>Print results</button>
+</div>
 <div class="ticket-cta">
 <p><strong>Want the weight filled in automatically?</strong> Join early access for vehicle lookup and faster quotes.</p>
 <a class="btn btn-primary btn-sm" href="/#join" data-track="ticket_join">Join early access</a>
 </div>
 </form>
 
-<aside class="side-tools" aria-label="More free tools"><h2>More free tools</h2><a href="/scrap-car-value-calculator/">Scrap car value calculator</a><p>Just the yard payout: weight × your rate.</p><a href="/tow-job-profit-calculator/">Tow job profit calculator</a><p>What a haul really costs, or the minimum to charge for one.</p><a href="/vehicle-weight-lookup/">Car weight lookup</a><p>Verified curb weights, with the source.</p></aside>
+<aside class="side-tools" aria-label="More free tools"><h2>Use it with</h2><a href="/scrap-yard-comparison/">Scrap yard comparison</a><p>Which yard leaves you more once deductions and the drive are paid.</p><a href="/tow-job-profit-calculator/">Tow job profit calculator</a><p>Check a tow offer, or the least to quote for your hourly target.</p><a href="/vehicle-weight-lookup/">Car weight lookup</a><p>Verified curb weights by year, make and model, with the source.</p></aside>
 </section>
 <div class="ticks" aria-hidden="true"></div>
 <section class="wrap section prose">
@@ -92,6 +106,7 @@
 <li><strong>Profit at the seller's ask</strong> = yard payout − transportation − other costs − asking price.</li>
 </ol>
 <p>If the maximum offer would be below zero, the calculator tells you how far short you are instead. That car can't hit your target profit at this yard rate.</p>
+<figure class="photo"><picture><source type="image/avif" srcset="/assets/img/salvage-cars-in-yard-480.avif 480w, /assets/img/salvage-cars-in-yard-760.avif 760w, /assets/img/salvage-cars-in-yard-1140.avif 1140w" sizes="(max-width: 808px) calc(100vw - 48px), 760px"><source type="image/webp" srcset="/assets/img/salvage-cars-in-yard-480.webp 480w, /assets/img/salvage-cars-in-yard-760.webp 760w, /assets/img/salvage-cars-in-yard-1140.webp 1140w" sizes="(max-width: 808px) calc(100vw - 48px), 760px"><img src="/assets/img/salvage-cars-in-yard-760.jpg" width="760" height="428" alt="Older cars waiting in a car breaker's yard" loading="lazy" decoding="async"></picture><figcaption>Every car in a yard like this started with an offer. The yard pays on scale weight, so that is where the math starts. <span>Photo: Guillaume Vachey, <a href="/privacy/#image-credits">CC0</a>.</span></figcaption></figure>
 <h2>Worked example</h2>
 <div class="table-box"><table class="data">
 <caption class="hp">Illustrative calculation for a 2014 Chevrolet Malibu</caption>
@@ -157,9 +172,11 @@
 <span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
 <nav aria-label="Footer">
 <a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
-<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/scrap-yard-comparison/">Scrap yard comparison</a>
+<a href="/salvage-auction-bid-calculator/">Salvage auction max bid calculator</a>
 <a href="/tow-job-profit-calculator/">Tow job profit calculator</a>
-<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/vehicle-weight-lookup/">Car weight lookup</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
 <a href="/scrap-price-per-ton-converter/">Scrap price per ton converter</a>
 <a href="/privacy/">Privacy</a>
 </nav>
@@ -168,6 +185,7 @@
 </footer>
 <script src="/assets/calc.js" defer></script>
 <script src="/assets/hooks.js" defer></script>
+<script src="/assets/kit.js" defer></script>
 <script src="/assets/app.js" defer></script>
 </body>
 </html>

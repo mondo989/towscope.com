@@ -44,6 +44,36 @@
     function show(name, on) { if (shows[name]) shows[name].hidden = !on; }
     function out(name, text) { if (outs[name]) outs[name].textContent = text; }
 
+    // "What changes the answer": the same calculation with one input changed.
+    var sensBody = $("[data-sens]", form);
+    var sensHead = $("[data-sens-col]", form);
+    function renderSens(base) {
+      if (!sensBody || !window.TowScopeKit) return;
+      var inp = {
+        weightLbs: val("weightLbs"), rate: val("rate"), unit: val("unit"),
+        deductions: val("deductions"), transport: val("transport"), otherCosts: val("otherCosts"),
+        targetProfit: val("targetProfit"), askingPrice: val("askingPrice")
+      };
+      var atAsk = base.profitAtAskCents !== null;
+      if (sensHead) sensHead.textContent = atAsk ? "Profit at ask" : "Max offer";
+      function pick(r) {
+        if (!r || !r.ok) return null;
+        if (atAsk) return BigInt(r.profitAtAskCents);
+        return BigInt(r.maxOfferCents !== null ? r.maxOfferCents : -r.shortfallCents);
+      }
+      function n(v) { var x = Calc.parseNumber(v); return x === null || isNaN(x) ? 0 : x; }
+      function variant(change) { var c = Object.assign({}, inp); change(c); return Calc.calculate(c); }
+      var b = pick(base);
+      var rows = [
+        { label: "As entered", cents: b, base: b },
+        { label: "Scrap prices drop 10%", cents: pick(variant(function (c) { c.rate = String(n(c.rate) * 0.9); })), base: b },
+        { label: "Car weighs 200 lb less", note: "the scale comes in light", cents: n(inp.weightLbs) > 200 ? pick(variant(function (c) { c.weightLbs = String(n(c.weightLbs) - 200); })) : null, base: b },
+        { label: "Towing costs $30 more", cents: pick(variant(function (c) { c.transport = String(n(c.transport) + 30); })), base: b },
+        { label: "A $75 part is missing", note: "the yard deducts it", cents: pick(variant(function (c) { c.deductions = String(n(c.deductions) + 75); })), base: b }
+      ];
+      window.TowScopeKit.sensitivity(sensBody, rows, function (c) { return Calc.formatMoney(Number(c)); });
+    }
+
     function update(ev) {
       var r = Calc.calculate({
         weightLbs: val("weightLbs"), rate: val("rate"), unit: val("unit"),
@@ -80,6 +110,7 @@
         show("ask", r.profitAtAskCents !== null);
       }
 
+      renderSens(r);
       if (ev && ev.type !== "submit" && caption) caption.textContent = "Your calculation";
       if (ev && form.hasAttribute("data-remember")) {
         var p = loadPrefs() || {};
@@ -102,6 +133,23 @@
       el.weightLbs.value = String(qn);
       fromLookup = true;
     }
+
+    // Numbers sent from another TowScope tool. Nothing is filled in until the
+    // visitor confirms, and filling in doesn't save their yard settings.
+    var Kit = window.TowScopeKit;
+    if (Kit && form.hasAttribute("data-accept-handoff")) {
+      var pending = Kit.handoff.peek(location.pathname);
+      if (pending) {
+        Kit.handoff.banner(form, pending, function (f) {
+          fields.forEach(function (k) { if (f[k] !== undefined && el[k]) el[k].value = f[k]; });
+          var extra = form.querySelector("details.extra");
+          if (extra && (Number(f.deductions) > 0 || Number(f.otherCosts) > 0)) extra.open = true;
+          update();
+          if (caption) caption.textContent = "From the " + pending.from;
+        });
+      }
+    }
+    if (Kit) Kit.bindPrint(form);
 
     form.addEventListener("input", update);
     form.addEventListener("change", update);
@@ -140,6 +188,13 @@
   $all("form[data-lead]").forEach(initLeadForm);
   $all("[data-track]").forEach(function (a) {
     a.addEventListener("click", function () { TS.track("cta_click", { cta: a.getAttribute("data-track"), page: location.pathname }); });
+  });
+  // Header "All tools" menu: close on Escape or a click outside it.
+  $all("details.nav-tools").forEach(function (d) {
+    document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+    d.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && d.open) { d.open = false; var s = d.querySelector("summary"); if (s) s.focus(); }
+    });
   });
   var yr = $("[data-year]");
   if (yr) yr.textContent = String(new Date().getFullYear());
