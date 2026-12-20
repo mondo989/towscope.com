@@ -515,3 +515,11 @@ figure.photo figcaption a { color: var(--text-3); }
 .rel span { display: block; margin-top: 4px; color: var(--text-2); font-size: 15px; }
 .rel b::after { content: " →"; color: var(--orange); }
 @media print { figure.photo, .related-tools { display: none !important; } }
+
+/* v8: tool icons (sprite in /assets/icons.svg) */
+.ico { display: inline-block; flex: none; width: 24px; height: 24px; color: inherit; vertical-align: middle; }
+.ico-nav { grid-row: 1 / 3; width: 26px; height: 26px; margin-top: 2px; color: var(--text); }
+.nav-menu a { display: grid !important; grid-template-columns: 26px 1fr; column-gap: 12px; }
+.ico-card { width: 44px; height: 44px; color: var(--ink); margin-bottom: 4px; --icon-accent: #E8651C; }
+.ico-rel { width: 36px; height: 36px; color: var(--text); margin-bottom: 10px; display: block; }
+.ico-hero { display: block; width: 56px; height: 56px; color: var(--text); margin-bottom: 18px; }

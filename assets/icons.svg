@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- TowScope tool icons. 32x32 grid, 2.5px strokes in currentColor, square caps,
+     miter joins, one safety-orange accent (CSS var icon-accent, default #FF7A2F). -->
+<symbol id="i-offer" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M5 7h22v6a3 3 0 0 0 0 6v6H5v-6a3 3 0 0 0 0-6z"/></g>
+<rect x="8.75" y="10.75" width="2.5" height="2.5" fill="currentColor"/><rect x="8.75" y="18.75" width="2.5" height="2.5" fill="currentColor"/>
+<path d="M20.6 12.4c-.5-.9-1.5-1.4-2.6-1.4-1.5 0-2.6.8-2.6 2s1 1.6 2.6 2 2.6.9 2.6 2.1-1.1 2-2.6 2c-1.2 0-2.2-.5-2.7-1.4M18 9.5v13" fill="none" stroke="var(--icon-accent, #FF7A2F)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/></symbol>
+<symbol id="i-value" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<rect x="4" y="11" width="20" height="16"/></g><path d="M5.25 18.5l3.75-2.5 5 3 5-3 3.75 2.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<path d="M19 3h8v8l-4.5 4.5-8-8z" fill="none" stroke="var(--icon-accent, #FF7A2F)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="22.5" y="5.5" width="2" height="2" fill="var(--icon-accent, #FF7A2F)"/></symbol>
+<symbol id="i-tow" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M20 21v-8h5l4 5v3"/><path d="M3 21h17"/><path d="M6 21V8h3.5"/><circle cx="8" cy="24" r="2.5"/><circle cx="24" cy="24" r="2.5"/></g>
+<path d="M12 8v6a2 2 0 0 1-4 0" fill="none" stroke="var(--icon-accent, #FF7A2F)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/></symbol>
+<symbol id="i-yards" viewBox="0 0 32 32"><g fill="none" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M9 21l-4-5.2A5 5 0 1 1 13 15.8z" stroke="currentColor"/><circle cx="9" cy="12" r="1.25" fill="currentColor" stroke="none"/>
+<path d="M23 16l-4-5.2A5 5 0 1 1 27 10.8z" stroke="var(--icon-accent, #FF7A2F)"/><circle cx="23" cy="7" r="1.25" fill="var(--icon-accent, #FF7A2F)" stroke="none"/>
+<path d="M9 26h9l5-5" stroke="currentColor" stroke-linecap="butt" stroke-dasharray="2.5 2.5"/></g></symbol>
+<symbol id="i-auction" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<rect x="5" y="10" width="13" height="6" transform="rotate(-45 11.5 13)"/><path d="M15 17l10 10"/><path d="M3 28.5h12"/></g>
+<path d="M19 4h10M19 4v3M29 4v3" fill="none" stroke="var(--icon-accent, #FF7A2F)" stroke-width="2.5" stroke-linecap="square"/></symbol>
+<symbol id="i-weight" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M4 20v-3l3-5h12l5 5h4v3z"/><circle cx="9" cy="21.5" r="2"/><circle cx="23" cy="21.5" r="2"/><path d="M6 26v3M26 26v3"/></g>
+<path d="M2 26h28" stroke="var(--icon-accent, #FF7A2F)" stroke-width="2.5" stroke-linecap="square"/></symbol>
+<symbol id="i-convert" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M5 8h20M21 4l4 4-4 4"/><path d="M27 24H7M11 20l-4 4 4 4"/></g>
+<path d="M13 19h6l-1.25-5h-3.5z" fill="var(--icon-accent, #FF7A2F)"/><path d="M14.75 14v-2h2.5v2" fill="none" stroke="var(--icon-accent, #FF7A2F)" stroke-width="1.75"/></symbol>
+</svg>
