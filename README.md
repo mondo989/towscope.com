@@ -5,7 +5,7 @@ Static landing site for TowScope, served by GitHub Pages from this repo's root (
 ## Pages
 | URL | File |
 |---|---|
-| `/` | `index.html` (hero, offer calculator, how it works, who it's for, weight database, towing features, FAQ, early access, vehicle request) |
+| `/` | `index.html` (hero, offer calculator, how it works, who it's for, weight database, towing features, FAQ) |
 | `/junk-car-offer-calculator/` | `junk-car-offer-calculator/index.html` |
 | `/scrap-car-value-calculator/` | `scrap-car-value-calculator/index.html` |
 | `/tow-job-profit-calculator/` | `tow-job-profit-calculator/index.html` (check an offer / price a tow) |
@@ -23,7 +23,7 @@ Second-wave routes (`/scrap-metal-weight-calculator/`, `/towing-cost-calculator/
 - `assets/tow-calc.js` tow job profit math (pure, exact BigInt fractions, unit-tested in `tests/tow-calc.test.js`). `assets/tow-app.js` binds that page. Saved truck costs use their own key `towscope:tow-profile`, written only when the visitor presses Save; the scrap pages' `towscope:yard-prefs` is never touched.
 - `assets/convert.js` scrap price unit conversion (pure, exact BigInt fractions, unit-tested in `tests/convert.test.js`); `assets/convert-app.js` binds the converter page. It reads `towscope:yard-prefs` to prefill the quote but never writes it.
 - Vehicle weight lookup: the list in `vehicle-weight-lookup/index.html` (between `<!-- weights:start -->` and `<!-- weights:end -->`) is generated from the scrap-db file `data/references/us_manufacturer_weights.csv` (US manufacturer curb weights only) by `scripts/export-site-weights.py` in the scrap-db folder. Regenerate it there when new vehicles are verified; never paste unverified catalog estimates in. `assets/lookup.js` filters it. Each row links to `/junk-car-offer-calculator/?weight=N`; `app.js` prefills the weight field from `?weight=` without touching saved settings.
-- `assets/hooks.js` **stubs** for signup storage (`TowScope.submitLead`) and analytics (`TowScope.track`). Nothing is sent anywhere yet: leads go to the visitor's localStorage and events to the console. Replace these two functions once a backend and analytics tool are chosen.
+- `assets/hooks.js` **stub** for analytics (`TowScope.track`): events go to the console only. Replace it once an analytics tool is chosen. The early access and vehicle request forms were removed on 2026-12-20; the site collects no personal details.
 - `assets/site.css` styles ("Scale Ticket" design: charcoal, paper white, safety orange; Barlow Condensed, IBM Plex Mono, Inter).
 
 - `assets/exact.js` exact BigInt fraction math shared by the two tools below.

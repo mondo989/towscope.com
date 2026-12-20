@@ -1,6 +1,6 @@
 /*
  * TowScope page behaviour: the offer calculator and the two lead forms.
- * Needs calc.js (TowScopeCalc) and hooks.js (TowScope.submitLead / track).
+ * Needs calc.js (TowScopeCalc) and hooks.js (TowScope.track).
  */
 (function () {
   "use strict";
@@ -159,33 +159,7 @@
     else if (prefs && caption) caption.textContent = "Example weight · your yard settings";
   }
 
-  function initLeadForm(form) {
-    var kind = form.getAttribute("data-lead");
-    var done = form.parentNode.querySelector("[data-thanks]");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
-      var data = {};
-      new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
-      if (data.website) return; // honeypot filled: a bot
-      delete data.website;
-      var btn = form.querySelector("button[type=submit]");
-      if (btn) btn.disabled = true;
-      TS.submitLead(kind, data).then(function () {
-        TS.track(kind === "early_access" ? "early_access_submitted" : "vehicle_requested", {
-          business_type: data.business_type, volume: data.volume, page: location.pathname
-        });
-        form.hidden = true;
-        if (done) { done.hidden = false; done.focus(); }
-      }, function () {
-        if (btn) btn.disabled = false;
-        alert("Sorry, that didn't go through. Please try again.");
-      });
-    });
-  }
-
   $all("form[data-calc]").forEach(initCalc);
-  $all("form[data-lead]").forEach(initLeadForm);
   $all("[data-track]").forEach(function (a) {
     a.addEventListener("click", function () { TS.track("cta_click", { cta: a.getAttribute("data-track"), page: location.pathname }); });
   });
