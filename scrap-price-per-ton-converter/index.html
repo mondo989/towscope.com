@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrap Price per Ton Converter: Net Ton, Gross Ton, CWT, per Pound | TowScope</title>
+<meta name="description" content="Convert a scrap metal price between net ton, gross ton, hundredweight and per pound, and see what the quote pays for a car. Free, no signup.">
+<link rel="canonical" href="https://towscope.com/scrap-price-per-ton-converter/">
+<meta name="theme-color" content="#16181A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TowScope">
+<meta property="og:title" content="Scrap Price per Ton Converter: Net Ton, Gross Ton, CWT, per Pound | TowScope">
+<meta property="og:description" content="Convert a scrap metal price between net ton, gross ton, hundredweight and per pound, and see what the quote pays for a car. Free, no signup.">
+<meta property="og:url" content="https://towscope.com/scrap-price-per-ton-converter/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/" aria-label="TowScope home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#FF7A2F"/><circle cx="17" cy="17" r="8" fill="none" stroke="#16181A" stroke-width="3"/><path d="M17 4v7M17 23v7M4 17h7M23 17h7" stroke="#16181A" stroke-width="3"/></svg><span>TOWSCOPE</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/junk-car-offer-calculator/">Offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap value</a>
+<a href="/tow-job-profit-calculator/">Tow job profit</a>
+<a href="/vehicle-weight-lookup/">Weight lookup</a>
+<a href="/scrap-price-per-ton-converter/" aria-current="page">Ton converter</a>
+<a href="/#faq">FAQ</a>
+<a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap page-hero">
+<p class="eyebrow" style="margin-bottom:16px">Free converter · No signup required</p>
+<h1 class="display-1">Scrap price per ton converter</h1>
+<p class="lede">Turn any scrap quote into a price per net ton, gross ton, hundredweight and pound, and see what it pays for a car.</p>
+</section>
+<section class="wrap calc-solo" style="padding-bottom:72px">
+<form class="ticket conv" id="conv" data-convert aria-labelledby="conv-title" novalidate>
+<div class="ticket-head"><strong id="conv-title">PRICE CONVERTER</strong><span data-caption>Example quote</span></div>
+<div class="ticket-fields">
+<label class="f">Price ($)<input name="price" inputmode="decimal" value="225" autocomplete="off"></label>
+<label class="f">Quoted per<select name="unit"><option value="net_ton" selected>Net ton · 2,000 lb</option><option value="gross_ton">Gross ton · 2,240 lb</option><option value="cwt">Hundredweight · 100 lb</option><option value="lb">Pound</option></select></label>
+<label class="f full">Car weight (lbs)<input name="weightLbs" inputmode="decimal" value="3500" autocomplete="off" aria-describedby="w-hint"><small class="f-hint" id="w-hint">Don't know it? <a href="/vehicle-weight-lookup/">Look up a verified curb weight</a>.</small></label>
+<p class="f full field-error" data-errors role="alert" hidden></p>
+</div>
+<div class="ticket-lines conv-lines" aria-live="polite">
+<div data-row="net_ton"><span>Per net ton <small>2,000 lb</small></span><b data-rate="net_ton">$225.00</b></div>
+<div data-row="gross_ton"><span>Per gross ton <small>2,240 lb</small></span><b data-rate="gross_ton">$252.00</b></div>
+<div data-row="cwt"><span>Per hundredweight <small>100 lb</small></span><b data-rate="cwt">$11.25</b></div>
+<div data-row="lb"><span>Per pound</span><b data-rate="lb">$0.1125</b></div>
+<p class="conv-approx" data-approx hidden>≈ rounded for display. The car total uses the exact price.</p>
+</div>
+<div class="ticket-total" aria-live="polite">
+<div class="label">THIS CAR AT THAT PRICE</div>
+<div class="big-number" data-car>$393.75</div>
+<p class="fine">Weight × price, before yard deductions, hauling and your profit. Your yard's scale weight decides the payout.</p>
+<p class="next-tool"><a href="/junk-car-offer-calculator/?weight=3500" data-offer-link data-track="convert_to_offer">Buying the car? Work out your maximum offer →</a></p>
+</div>
+<details class="extra conv-target" data-target-box><summary>Price needed for a target <span>what must the yard pay?</span></summary>
+<div class="extra-fields"><label class="f">Car must bring ($)<input name="target" inputmode="decimal" placeholder="400" autocomplete="off"></label></div>
+<p class="hint" data-target-out>Enter an amount to see the lowest price per unit that gets this car there.</p>
+</details>
+<div class="conv-table">
+<p class="conv-table-head">Other car weights at this price</p>
+<div class="ticket-lines" data-weights-table>
+<div><span>2,500 lb</span><b data-at="2500">$281.25</b></div>
+<div><span>3,000 lb</span><b data-at="3000">$337.50</b></div>
+<div><span>4,000 lb</span><b data-at="4000">$450.00</b></div>
+<div><span>5,000 lb</span><b data-at="5000">$562.50</b></div>
+</div>
+</div>
+</form>
+
+<aside class="side-tools" aria-label="More free tools"><h2>More free tools</h2><a href="/vehicle-weight-lookup/">Car weight lookup</a><p>Verified curb weights, with the manufacturer source.</p><a href="/scrap-car-value-calculator/">Scrap car value calculator</a><p>What the yard should pay, with deductions.</p><a href="/junk-car-offer-calculator/">Junk car offer calculator</a><p>Your maximum offer after hauling and profit.</p></aside>
+</section>
+<div class="ticks" aria-hidden="true"></div>
+<section class="wrap section prose">
+<h2>Scrap weight units</h2>
+<p>Yards and scrap buyers in the US quote by four units. The dollar figure means nothing until you know which one.</p>
+<div class="table-box"><table class="data">
+<thead><tr><th>Unit</th><th>Also called</th><th class="num">Pounds</th><th class="num">Kilograms</th></tr></thead>
+<tbody>
+<tr><td>Net ton</td><td>Short ton, ton</td><td class="num">2,000</td><td class="num">907.2</td></tr>
+<tr><td>Gross ton</td><td>Long ton</td><td class="num">2,240</td><td class="num">1,016.0</td></tr>
+<tr><td>Hundredweight</td><td>CWT</td><td class="num">100</td><td class="num">45.4</td></tr>
+<tr><td>Pound</td><td>lb</td><td class="num">1</td><td class="num">0.45</td></tr>
+</tbody></table></div>
+<p>A metric ton (tonne) is 1,000 kg, about 2,204.6 lb. It falls between the net ton and the gross ton, so ask which ton a quote means if it isn't written down.</p>
+<h2>How to convert a scrap price</h2>
+<p>First turn the quote into a price per pound, then multiply by the pounds in the unit you want:</p>
+<p><code>price per lb = quoted price ÷ pounds in the quoted unit</code><br><code>price in new unit = price per lb × pounds in the new unit</code></p>
+<p>Example: $250 per gross ton is $250 ÷ 2,240 = about $0.1116 per pound. That's about $223.21 per net ton and $11.16 per hundredweight.</p>
+<p>Shortcuts: a price per hundredweight times 20 gives the price per net ton, and times 22.4 gives the price per gross ton.</p>
+<h2>Comparing two quotes</h2>
+<p>Yard A offers $240 per net ton. Yard B offers $260 per gross ton. B's number is bigger, but convert it and it's about $232.14 per net ton. On a 3,500 lb car, A pays $420.00 and B pays $406.25, so A is worth $13.75 more before you count the drive to each yard.</p>
+<p>At the same dollar figure, a net ton price always pays 12% more than a gross ton price, because the gross ton has 240 more pounds in it.</p>
+<h2>What a quote means per car</h2>
+<p>At $225 per net ton, which is $0.1125 per pound:</p>
+<div class="table-box"><table class="data">
+<thead><tr><th>Car weight</th><th>Typical vehicle</th><th class="num">Value</th></tr></thead>
+<tbody>
+<tr><td>2,500 lb</td><td>Older compact car</td><td class="num">$281.25</td></tr>
+<tr><td>3,000 lb</td><td>Compact or midsize sedan</td><td class="num">$337.50</td></tr>
+<tr><td>3,500 lb</td><td>Midsize sedan or small SUV</td><td class="num">$393.75</td></tr>
+<tr><td>4,500 lb</td><td>Minivan or midsize SUV</td><td class="num">$506.25</td></tr>
+<tr><td>5,500 lb</td><td>Full-size pickup</td><td class="num">$618.75</td></tr>
+</tbody></table></div>
+<p>These use curb weight. A car missing its engine, wheels or fluids weighs less on the scale, and many yards deduct for tires or a full fuel tank. Use the <a href="/scrap-car-value-calculator/">scrap car value calculator</a> to include deductions.</p>
+</section>
+<section id="faq" class="rule">
+<div class="wrap narrow section">
+<p class="eyebrow">FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Common questions.</h2>
+<div class="faq">
+<details open><summary>How many pounds are in a ton of scrap?</summary><p>It depends on the ton. A net ton is 2,000 lb and a gross ton is 2,240 lb. Most US auto scrap is quoted per net ton, but some yards use gross tons, so check.</p></details>
+<details><summary>Is a gross ton price better than a net ton price?</summary><p>Not at the same number. $250 per net ton pays 12% more than $250 per gross ton, because each gross ton holds 240 more pounds. Convert both to a price per pound to compare.</p></details>
+<details><summary>What does CWT mean on a scrap quote?</summary><p>CWT is hundredweight, which is 100 lb in the US. Multiply a CWT price by 20 to get the price per net ton.</p></details>
+<details><summary>How do I convert a price per pound to a price per ton?</summary><p>Multiply by 2,000 for a net ton or by 2,240 for a gross ton. $0.11 per pound is $220 per net ton or $246.40 per gross ton.</p></details>
+</div>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many pounds are in a ton of scrap?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the ton. A net ton is 2,000 lb and a gross ton is 2,240 lb. Most US auto scrap is quoted per net ton, but some yards use gross tons, so check."}}, {"@type": "Question", "name": "Is a gross ton price better than a net ton price?", "acceptedAnswer": {"@type": "Answer", "text": "Not at the same number. $250 per net ton pays 12% more than $250 per gross ton, because each gross ton holds 240 more pounds. Convert both to a price per pound to compare."}}, {"@type": "Question", "name": "What does CWT mean on a scrap quote?", "acceptedAnswer": {"@type": "Answer", "text": "CWT is hundredweight, which is 100 lb in the US. Multiply a CWT price by 20 to get the price per net ton."}}, {"@type": "Question", "name": "How do I convert a price per pound to a price per ton?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply by 2,000 for a net ton or by 2,240 for a gross ton. $0.11 per pound is $220 per net ton or $246.40 per gross ton."}}]}</script>
+</section>
+
+<section id="join" class="on-orange">
+<div class="wrap section split">
+<div>
+<p class="eyebrow">Early access</p>
+<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
+</div>
+<div class="panel">
+<form class="form-grid" data-lead="early_access">
+<label class="f">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="f">Business type<select name="business_type" required><option value="">Choose one</option><option>Independent scrap buyer</option><option>Towing company</option><option>Junk car removal</option><option>Scrapyard or recycler</option><option>Auto repair or dealer</option><option>Other</option></select></label>
+<details class="extra full dark"><summary>Add details <span>optional</span></summary>
+<div class="extra-fields three">
+<label class="f">Name<input name="name" autocomplete="name"></label>
+<label class="f">Cars per month<select name="volume"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+<label class="f">State<input name="state" placeholder="Michigan" autocomplete="address-level1"></label>
+</div>
+</details>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit" class="btn btn-primary">Join early access</button>
+<p class="form-note">We'll only use your email to contact you about TowScope. <a href="/privacy/">Privacy</a></p>
+</form>
+<p class="thanks" data-thanks tabindex="-1" hidden>You're on the list. We'll be in touch.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© <span data-year>2026</span> TowScope · Estimates only. Your yard's grading and scale weight decide the payout.</span>
+<nav aria-label="Footer">
+<a href="/junk-car-offer-calculator/">Junk car offer calculator</a>
+<a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
+<a href="/tow-job-profit-calculator/">Tow job profit calculator</a>
+<a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/scrap-price-per-ton-converter/">Scrap price per ton converter</a>
+<a href="/privacy/">Privacy</a>
+</nav>
+<span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
+</div>
+</footer>
+<script src="/assets/convert.js" defer></script>
+<script src="/assets/hooks.js" defer></script>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/convert-app.js" defer></script>
+</body>
+</html>

@@ -92,11 +92,23 @@
       }
     }
 
+    // A weight passed from the vehicle weight lookup (?weight=2628). Only the
+    // weight field is filled; saved yard settings are left as they are.
+    var fromLookup = false;
+    var qw = null;
+    try { qw = new URLSearchParams(location.search).get("weight"); } catch (e) {}
+    var qn = Calc.parseNumber(qw);
+    if (el.weightLbs && qn && qn > 0 && qn <= 20000) {
+      el.weightLbs.value = String(qn);
+      fromLookup = true;
+    }
+
     form.addEventListener("input", update);
     form.addEventListener("change", update);
     form.addEventListener("submit", function (e) { e.preventDefault(); update(e); });
     update();
-    if (prefs && caption) caption.textContent = "Example weight · your yard settings";
+    if (caption && fromLookup) caption.textContent = "Weight from lookup" + (prefs ? " · your yard settings" : "");
+    else if (prefs && caption) caption.textContent = "Example weight · your yard settings";
   }
 
   function initLeadForm(form) {

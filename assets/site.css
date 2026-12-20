@@ -303,3 +303,54 @@ table.data td.num { text-align: right; }
   .legs .f input { font-size: 18px; padding: 0 10px; }
 }
 .ticket-fields > .full { grid-column: 1 / -1; }
+
+/* v4: vehicle weight lookup */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wl { max-width: 980px; }
+.wl .ticket-fields { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.wl-list { border-top: 2px dashed var(--paper-line); }
+.wv { border-bottom: 1px solid var(--paper-line); }
+.wv summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; grid-template-areas: "mark name range" "mark meta range"; column-gap: 12px; align-items: center; padding: 14px 24px; min-height: 64px; }
+.wv summary::-webkit-details-marker { display: none; }
+.wv summary::before { content: "+"; grid-area: mark; font: 700 18px/1 var(--mono); color: var(--orange-dark); }
+.wv[open] summary::before { content: "−"; }
+.wv summary:hover .wv-name { text-decoration: underline; }
+.wv-name { grid-area: name; font: 700 18px/1.25 var(--body); }
+.wv-meta { grid-area: meta; font: 500 13px var(--mono); color: var(--dark-text-3); }
+.wv-range { grid-area: range; font: 700 17px var(--mono); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wv-body { padding: 0 24px 18px 54px; }
+.wl table.data { font-size: 15px; }
+.wl table.data th { color: var(--dark-text-3); }
+.wl table.data th, .wl table.data td { border-bottom-color: var(--paper-line); padding: 10px 12px; }
+.wl table.data td:first-child { padding-left: 0; }
+.wl table.data td.num { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
+.wv-go { text-align: right; white-space: nowrap; padding-right: 0 !important; }
+.wv-go a { color: var(--orange-dark); font: 700 14px var(--body); }
+.wv-note { display: block; font: 400 12px var(--body); color: var(--dark-text-2); margin-top: 2px; }
+.wv-src { margin: 12px 0 0; font-size: 14px; color: var(--dark-text-2); }
+.wv-src a { color: var(--orange-dark); }
+.wl .pill, .conv .pill { color: var(--orange-dark); border-color: rgba(168,67,10,.55); background: rgba(255,122,47,.14); }
+.wv-hint { margin: 8px 0 0; font-size: 14px; font-weight: 600; }
+.wl-empty { padding: 20px 24px; border-top: 2px dashed var(--paper-line); }
+.wl-empty p { margin: 0; }
+.wl-empty a { color: var(--orange-dark); }
+.ticket-cta a:not(.btn) { color: var(--orange-dark); }
+@media (max-width: 560px) {
+  .wl .ticket-fields { grid-template-columns: 1fr; }
+  .wv summary { padding: 12px 18px; grid-template-areas: "mark name name" "mark meta range"; }
+  .wv-body { padding: 0 18px 16px; }
+  .wl-empty { padding: 18px; }
+}
+
+/* v4: scrap price per ton converter */
+.conv-lines small { font-size: 12px; color: var(--dark-text-3); margin-left: 6px; }
+.conv-lines .quoted { background: #FFE6D6; margin: 0 -10px; padding: 4px 10px; border-radius: 4px; }
+.conv-lines .quoted > span:first-child::after { content: "as quoted"; margin-left: 8px; font: 700 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--orange-dark); }
+.conv-approx { margin: 4px 0 0; font: 400 13px var(--body); color: var(--dark-text-3); }
+.conv-target { margin: 16px 24px 0; }
+.conv-target .hint { font-size: 14px; font-weight: 600; }
+.conv-table { padding-bottom: 6px; }
+.conv-table-head { margin: 16px 24px 0; font: 700 13px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dark-text-3); }
+.conv-table .ticket-lines { border-top: 0; padding-top: 8px; }
+.ticket .f-hint a { color: var(--orange-dark); font-weight: 600; }
+@media (max-width: 560px) { .conv-target { margin: 14px 18px 0; } .conv-table-head { margin-left: 18px; } }

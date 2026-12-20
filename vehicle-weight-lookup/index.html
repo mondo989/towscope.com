@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vehicle Weight Lookup: curb weights for scrap pricing | TowScope</title>
-<meta name="description" content="Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Coming soon to TowScope. Request a vehicle.">
+<title>Car Weight Lookup: Verified Curb Weights by Year, Make and Model | TowScope</title>
+<meta name="description" content="Search curb weights for cars, SUVs, minivans and pickups. Every weight is checked against the manufacturer's US spec sheet, with the source shown. Free, no signup.">
 <link rel="canonical" href="https://towscope.com/vehicle-weight-lookup/">
 <meta name="theme-color" content="#16181A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TowScope">
-<meta property="og:title" content="Vehicle Weight Lookup: curb weights for scrap pricing | TowScope">
-<meta property="og:description" content="Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Coming soon to TowScope. Request a vehicle.">
+<meta property="og:title" content="Car Weight Lookup: Verified Curb Weights by Year, Make and Model | TowScope">
+<meta property="og:description" content="Search curb weights for cars, SUVs, minivans and pickups. Every weight is checked against the manufacturer's US spec sheet, with the source shown. Free, no signup.">
 <meta property="og:url" content="https://towscope.com/vehicle-weight-lookup/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -29,6 +29,7 @@
 <a href="/scrap-car-value-calculator/">Scrap value</a>
 <a href="/tow-job-profit-calculator/">Tow job profit</a>
 <a href="/vehicle-weight-lookup/" aria-current="page">Weight lookup</a>
+<a href="/scrap-price-per-ton-converter/">Ton converter</a>
 <a href="/#faq">FAQ</a>
 <a class="btn btn-primary btn-sm" href="/#join" data-track="nav_join">Join early access</a>
 </nav>
@@ -36,36 +37,546 @@
 </header>
 <main id="main">
 <section class="wrap page-hero">
-<p class="eyebrow" style="margin-bottom:16px"><span class="pill">Coming to early access</span></p>
-<h1 class="display-1">Vehicle weight lookup</h1>
-<p class="lede">Curb weights for US cars, SUVs, vans and light pickups, with the source and a confidence label on every result. Search opens to early-access members first. Until then, enter a weight you know in the <a href="/junk-car-offer-calculator/">offer calculator</a>.</p>
-<div class="cta-row">
-<a class="btn btn-primary" href="#join" data-track="lookup_join">Get lookup first</a>
-<a class="btn btn-ghost" href="#request" data-track="lookup_request">Request a vehicle</a>
+<p class="eyebrow" style="margin-bottom:16px"><span class="pill">Live · verified vehicles only</span> Free · No signup</p>
+<h1 class="display-1">Car weight lookup</h1>
+<p class="lede">Curb weights for <span data-weights-count>35</span> vehicles, each one checked against the manufacturer's own US spec sheet. We add vehicles only after they're verified, so the list is short for now and growing.</p>
+</section>
+<section class="wrap" style="padding-bottom:72px">
+<div class="ticket wl">
+<div class="ticket-head"><strong>WEIGHT LOOKUP</strong><span data-wl-status>Showing all <span data-weights-count>35</span> vehicles</span></div>
+<form class="ticket-fields" role="search" data-wl-form>
+<label class="f">Year, make or model<input name="q" type="search" autocomplete="off" placeholder="e.g. 2008 Civic" data-wl-q></label>
+<label class="f">Make<select name="make" data-make-filter><option value="">All makes</option><option>Acura</option><option>Chevrolet</option><option>Chrysler</option><option>Dodge</option><option>Ford</option><option>Honda</option><option>Jeep</option><option>Mazda</option><option>Nissan</option></select></label>
+</form>
+<div class="wl-list" data-wl-list>
+<!-- weights:start -->
+<details class="wv" id="2011-acura-mdx" data-search="2011 acura mdx suv" data-make="Acura">
+<summary><span class="wv-name">2011 Acura MDX</span><span class="wv-meta">SUV · 5 configurations</span><span class="wv-range">4,550–4,627 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Base</td><td class="num">4,550 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4550" aria-label="Price a 2011 Acura MDX Base at 4,550 lb">Price it →</a></td></tr>
+<tr><td>Technology</td><td class="num">4,550 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4550" aria-label="Price a 2011 Acura MDX Technology at 4,550 lb">Price it →</a></td></tr>
+<tr><td>Technology + Entertainment</td><td class="num">4,568 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4568" aria-label="Price a 2011 Acura MDX Technology + Entertainment at 4,568 lb">Price it →</a></td></tr>
+<tr><td>Advance</td><td class="num">4,601 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4601" aria-label="Price a 2011 Acura MDX Advance at 4,601 lb">Price it →</a></td></tr>
+<tr><td>Advance + Entertainment</td><td class="num">4,627 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4627" aria-label="Price a 2011 Acura MDX Advance + Entertainment at 4,627 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-a5e2c5eedb4c98c14dc300004c6ec03e-2011-acura-mdx-specifications" rel="nofollow noopener" target="_blank">2011 Acura MDX Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,550 lb.</p>
+</div></details>
+<details class="wv" id="2011-acura-tsx" data-search="2011 acura tsx sedan" data-make="Acura">
+<summary><span class="wv-name">2011 Acura TSX</span><span class="wv-meta">Sedan · 3 configurations</span><span class="wv-range">3,400–3,680 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>MT</td><td class="num">3,400 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3400" aria-label="Price a 2011 Acura TSX MT at 3,400 lb">Price it →</a></td></tr>
+<tr><td>AT</td><td class="num">3,470 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3470" aria-label="Price a 2011 Acura TSX AT at 3,470 lb">Price it →</a></td></tr>
+<tr><td>V-6</td><td class="num">3,680 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3680" aria-label="Price a 2011 Acura TSX V-6 at 3,680 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://acuranews.com/en-US/releases/release-1101218880aa4903b353c9a398ab345d-2011-acura-tsx-specifications" rel="nofollow noopener" target="_blank">2011 Acura TSX - Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,400 lb.</p>
+</div></details>
+<details class="wv" id="2018-chevrolet-express" data-search="2018 chevrolet express cargo van" data-make="Chevrolet">
+<summary><span class="wv-name">2018 Chevrolet Express</span><span class="wv-meta">Cargo van · 8 configurations</span><span class="wv-range">5,225–5,992 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>G2500 regular wheelbase cargo (CG23405) · 4.3L V6 gas</td><td class="num">5,225 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5225" aria-label="Price a 2018 Chevrolet Express G2500 regular wheelbase cargo (CG23405) · 4.3L V6 gas at 5,225 lb">Price it →</a></td></tr>
+<tr><td>G3500 regular wheelbase cargo (CG33405) · 4.3L V6 gas</td><td class="num">5,266 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5266" aria-label="Price a 2018 Chevrolet Express G3500 regular wheelbase cargo (CG33405) · 4.3L V6 gas at 5,266 lb">Price it →</a></td></tr>
+<tr><td>G3500 extended wheelbase cargo (CG33705) · 4.3L V6 gas</td><td class="num">5,482 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5482" aria-label="Price a 2018 Chevrolet Express G3500 extended wheelbase cargo (CG33705) · 4.3L V6 gas at 5,482 lb">Price it →</a></td></tr>
+<tr><td>G2500 extended wheelbase cargo (CG23705) · 4.3L V6 gas</td><td class="num">5,556 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5556" aria-label="Price a 2018 Chevrolet Express G2500 extended wheelbase cargo (CG23705) · 4.3L V6 gas at 5,556 lb">Price it →</a></td></tr>
+<tr><td>G2500 regular wheelbase cargo (CG23405) · 2.8L Duramax diesel</td><td class="num">5,678 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5678" aria-label="Price a 2018 Chevrolet Express G2500 regular wheelbase cargo (CG23405) · 2.8L Duramax diesel at 5,678 lb">Price it →</a></td></tr>
+<tr><td>G3500 regular wheelbase cargo (CG33405) · 2.8L Duramax diesel</td><td class="num">5,767 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5767" aria-label="Price a 2018 Chevrolet Express G3500 regular wheelbase cargo (CG33405) · 2.8L Duramax diesel at 5,767 lb">Price it →</a></td></tr>
+<tr><td>G2500 extended wheelbase cargo (CG23705) · 2.8L Duramax diesel</td><td class="num">5,911 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5911" aria-label="Price a 2018 Chevrolet Express G2500 extended wheelbase cargo (CG23705) · 2.8L Duramax diesel at 5,911 lb">Price it →</a></td></tr>
+<tr><td>G3500 extended wheelbase cargo (CG33705) · 2.8L Duramax diesel</td><td class="num">5,992 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5992" aria-label="Price a 2018 Chevrolet Express G3500 extended wheelbase cargo (CG33705) · 2.8L Duramax diesel at 5,992 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://www.gmupfitter.com/wp-content/uploads/2021/05/2018-Express-Van-Cargo.pdf" rel="nofollow noopener" target="_blank">2018 Express Cargo Van 1WT, Municipal Specification Guide</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 5,225 lb.</p>
+</div></details>
+<details class="wv" id="2017-chrysler-pacifica" data-search="2017 chrysler pacifica minivan" data-make="Chrysler">
+<summary><span class="wv-name">2017 Chrysler Pacifica</span><span class="wv-meta">Minivan · 2 configurations</span><span class="wv-range">4,330–4,987 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Gas engine models</td><td class="num">4,330 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4330" aria-label="Price a 2017 Chrysler Pacifica Gas engine models at 4,330 lb">Price it →</a></td></tr>
+<tr><td>Hybrid engine models</td><td class="num">4,987 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4987" aria-label="Price a 2017 Chrysler Pacifica Hybrid engine models at 4,987 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2017_CH_Pacifica_SPsdsklpoec79pha2290e0rcp3r8.pdf" rel="nofollow noopener" target="_blank">2017 Chrysler Pacifica / Pacifica Hybrid Specifications (media.fcanorthamerica.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,330 lb.</p>
+</div></details>
+<details class="wv" id="2006-chrysler-town-and-country" data-search="2006 chrysler town &amp; country minivan" data-make="Chrysler">
+<summary><span class="wv-name">2006 Chrysler Town &amp; Country</span><span class="wv-meta">Minivan · 4 configurations</span><span class="wv-range">3,899–4,442 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Short wheelbase (113.3 in) Base</td><td class="num">3,899 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3899" aria-label="Price a 2006 Chrysler Town &amp; Country Short wheelbase (113.3 in) Base at 3,899 lb">Price it →</a></td></tr>
+<tr><td>Long wheelbase (119.3 in) LX</td><td class="num">4,239 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4239" aria-label="Price a 2006 Chrysler Town &amp; Country Long wheelbase (119.3 in) LX at 4,239 lb">Price it →</a></td></tr>
+<tr><td>Long wheelbase (119.3 in) Touring</td><td class="num">4,340 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4340" aria-label="Price a 2006 Chrysler Town &amp; Country Long wheelbase (119.3 in) Touring at 4,340 lb">Price it →</a></td></tr>
+<tr><td>Long wheelbase (119.3 in) Limited</td><td class="num">4,442 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4442" aria-label="Price a 2006 Chrysler Town &amp; Country Long wheelbase (119.3 in) Limited at 4,442 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2006TownandCountryspecs.pdf" rel="nofollow noopener" target="_blank">2006 Chrysler Town &amp; Country Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,899 lb.</p>
+</div></details>
+<details class="wv" id="2009-chrysler-town-and-country" data-search="2009 chrysler town &amp; country minivan" data-make="Chrysler">
+<summary><span class="wv-name">2009 Chrysler Town &amp; Country</span><span class="wv-meta">Minivan · 3 configurations</span><span class="wv-range">4,335–4,621 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 3.3L auto</td><td class="num">4,335 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4335" aria-label="Price a 2009 Chrysler Town &amp; Country LX 3.3L auto at 4,335 lb">Price it →</a></td></tr>
+<tr><td>Touring 3.8L auto</td><td class="num">4,507 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4507" aria-label="Price a 2009 Chrysler Town &amp; Country Touring 3.8L auto at 4,507 lb">Price it →</a></td></tr>
+<tr><td>Limited 4.0L auto</td><td class="num">4,621 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4621" aria-label="Price a 2009 Chrysler Town &amp; Country Limited 4.0L auto at 4,621 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2009_ChryslerTownCountrySpecifications_WN.pdf" rel="nofollow noopener" target="_blank">What&#x27;s New for &#x27;09 - 2009 Chrysler Town &amp; Country Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,335 lb.</p>
+</div></details>
+<details class="wv" id="2008-dodge-avenger" data-search="2008 dodge avenger sedan" data-make="Dodge">
+<summary><span class="wv-name">2008 Dodge Avenger</span><span class="wv-meta">Sedan · 5 configurations</span><span class="wv-range">3,355–3,738 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>SE 2.4L I4 FWD</td><td class="num">3,355 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3355" aria-label="Price a 2008 Dodge Avenger SE 2.4L I4 FWD at 3,355 lb">Price it →</a></td></tr>
+<tr><td>SXT 2.4L I4 FWD</td><td class="num">3,405 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3405" aria-label="Price a 2008 Dodge Avenger SXT 2.4L I4 FWD at 3,405 lb">Price it →</a></td></tr>
+<tr><td>SXT 2.7L V6 FWD</td><td class="num">3,465 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3465" aria-label="Price a 2008 Dodge Avenger SXT 2.7L V6 FWD at 3,465 lb">Price it →</a></td></tr>
+<tr><td>R/T 3.5L V6 FWD</td><td class="num">3,568 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3568" aria-label="Price a 2008 Dodge Avenger R/T 3.5L V6 FWD at 3,568 lb">Price it →</a></td></tr>
+<tr><td>R/T 3.5L V6 AWD</td><td class="num">3,738 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3738" aria-label="Price a 2008 Dodge Avenger R/T 3.5L V6 AWD at 3,738 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2008_DodgeAvengerSpecifications.pdf" rel="nofollow noopener" target="_blank">2008 Dodge Avenger Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,355 lb.</p>
+</div></details>
+<details class="wv" id="2012-dodge-charger" data-search="2012 dodge charger sedan" data-make="Dodge">
+<summary><span class="wv-name">2012 Dodge Charger</span><span class="wv-meta">Sedan · 5 configurations</span><span class="wv-range">3,961–4,450 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>SE RWD</td><td class="num">3,961 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3961" aria-label="Price a 2012 Dodge Charger SE RWD at 3,961 lb">Price it →</a></td></tr>
+<tr><td>SXT / SXT Plus RWD</td><td class="num">3,996 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3996" aria-label="Price a 2012 Dodge Charger SXT / SXT Plus RWD at 3,996 lb">Price it →</a></td></tr>
+<tr><td>SXT / SXT Plus AWD</td><td class="num">4,151 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4151" aria-label="Price a 2012 Dodge Charger SXT / SXT Plus AWD at 4,151 lb">Price it →</a></td></tr>
+<tr><td>R/T, R/T Plus, R/T Road &amp; Track, R/T Max RWD</td><td class="num">4,253 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4253" aria-label="Price a 2012 Dodge Charger R/T, R/T Plus, R/T Road &amp; Track, R/T Max RWD at 4,253 lb">Price it →</a></td></tr>
+<tr><td>R/T, R/T Plus, R/T, R/T Max AWD</td><td class="num">4,450 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4450" aria-label="Price a 2012 Dodge Charger R/T, R/T Plus, R/T, R/T Max AWD at 4,450 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_DG_Charger_SP_Revised.pdf" rel="nofollow noopener" target="_blank">2012 Dodge Charger Specifications (media.chrysler.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,961 lb.</p>
+</div></details>
+<details class="wv" id="2005-dodge-grand-caravan" data-search="2005 dodge grand caravan minivan" data-make="Dodge">
+<summary><span class="wv-name">2005 Dodge Grand Caravan</span><span class="wv-meta">Minivan · 2 configurations</span><span class="wv-range">4,146–4,252 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>SE (119.3 in WB)<small class="wv-note">The manufacturer printed this as an estimated curb weight.</small></td><td class="num">4,146 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4146" aria-label="Price a 2005 Dodge Grand Caravan SE (119.3 in WB) at 4,146 lb">Price it →</a></td></tr>
+<tr><td>SXT (119.3 in WB)<small class="wv-note">The manufacturer printed this as an estimated curb weight.</small></td><td class="num">4,252 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4252" aria-label="Price a 2005 Dodge Grand Caravan SXT (119.3 in WB) at 4,252 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2005MinivanSpecs.pdf" rel="nofollow noopener" target="_blank">2005 Dodge Caravan and Grand Caravan Specifications (Chrysler media 2005 minivan specs)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,146 lb.</p>
+</div></details>
+<details class="wv" id="2006-dodge-stratus" data-search="2006 dodge stratus sedan" data-make="Dodge">
+<summary><span class="wv-name">2006 Dodge Stratus</span><span class="wv-meta">Sedan · 2 configurations</span><span class="wv-range">3,135–3,242 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Sedan SXT</td><td class="num">3,135 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3135" aria-label="Price a 2006 Dodge Stratus Sedan SXT at 3,135 lb">Price it →</a></td></tr>
+<tr><td>Sedan R/T</td><td class="num">3,242 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3242" aria-label="Price a 2006 Dodge Stratus Sedan R/T at 3,242 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/stratus_sedan_specs.pdf" rel="nofollow noopener" target="_blank">2006 Dodge Stratus Sedan Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,135 lb.</p>
+</div></details>
+<details class="wv" id="2014-ford-f-150" data-search="2014 ford f-150 pickup" data-make="Ford">
+<summary><span class="wv-name">2014 Ford F-150</span><span class="wv-meta">Pickup · 13 configurations</span><span class="wv-range">4,764–5,774 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Regular cab · 8 ft box · 145 in WB · 2WD · 3.7L V6</td><td class="num">4,764 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4764" aria-label="Price a 2014 Ford F-150 Regular cab · 8 ft box · 145 in WB · 2WD · 3.7L V6 at 4,764 lb">Price it →</a></td></tr>
+<tr><td>Regular cab · 8 ft box · 145 in WB · 2WD · 5.0L V8</td><td class="num">4,901 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4901" aria-label="Price a 2014 Ford F-150 Regular cab · 8 ft box · 145 in WB · 2WD · 5.0L V8 at 4,901 lb">Price it →</a></td></tr>
+<tr><td>Regular cab · 8 ft box · 145 in WB · 2WD · 3.5L EcoBoost</td><td class="num">4,935 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4935" aria-label="Price a 2014 Ford F-150 Regular cab · 8 ft box · 145 in WB · 2WD · 3.5L EcoBoost at 4,935 lb">Price it →</a></td></tr>
+<tr><td>SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 3.7L V6</td><td class="num">5,333 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5333" aria-label="Price a 2014 Ford F-150 SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 3.7L V6 at 5,333 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 5.0L V8</td><td class="num">5,345 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5345" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 5.0L V8 at 5,345 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 3.5L EcoBoost</td><td class="num">5,380 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5380" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 3.5L EcoBoost at 5,380 lb">Price it →</a></td></tr>
+<tr><td>SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 5.0L V8</td><td class="num">5,461 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5461" aria-label="Price a 2014 Ford F-150 SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 5.0L V8 at 5,461 lb">Price it →</a></td></tr>
+<tr><td>SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 3.5L EcoBoost</td><td class="num">5,476 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5476" aria-label="Price a 2014 Ford F-150 SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 3.5L EcoBoost at 5,476 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 5.0L V8</td><td class="num">5,586 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5586" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 5.0L V8 at 5,586 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 6.2L V8</td><td class="num">5,607 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5607" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 6.5 ft box · 157 in WB · 2WD · 6.2L V8 at 5,607 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 3.5L EcoBoost</td><td class="num">5,615 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5615" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 3.5L EcoBoost at 5,615 lb">Price it →</a></td></tr>
+<tr><td>SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 6.2L V8</td><td class="num">5,689 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5689" aria-label="Price a 2014 Ford F-150 SuperCab (extended) · 6.5 ft box · 145 in WB · 4WD · 6.2L V8 at 5,689 lb">Price it →</a></td></tr>
+<tr><td>SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 6.2L V8</td><td class="num">5,774 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5774" aria-label="Price a 2014 Ford F-150 SuperCrew (crew) · 5.5 ft box · 145 in WB · 4WD · 6.2L V8 at 5,774 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: 2014 Ford F-150 Technical Specifications (Ford Motor Co.). Checked Dec 18, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,764 lb.</p>
+</div></details>
+<details class="wv" id="2001-honda-accord" data-search="2001 honda accord sedan" data-make="Honda">
+<summary><span class="wv-name">2001 Honda Accord</span><span class="wv-meta">Sedan · 10 configurations</span><span class="wv-range">2,943–3,329 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>DX MT</td><td class="num">2,943 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2943" aria-label="Price a 2001 Honda Accord DX MT at 2,943 lb">Price it →</a></td></tr>
+<tr><td>DX AT</td><td class="num">3,009 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3009" aria-label="Price a 2001 Honda Accord DX AT at 3,009 lb">Price it →</a></td></tr>
+<tr><td>LX MT</td><td class="num">3,031 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3031" aria-label="Price a 2001 Honda Accord LX MT at 3,031 lb">Price it →</a></td></tr>
+<tr><td>EX MT</td><td class="num">3,075 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3075" aria-label="Price a 2001 Honda Accord EX MT at 3,075 lb">Price it →</a></td></tr>
+<tr><td>LX AT</td><td class="num">3,097 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3097" aria-label="Price a 2001 Honda Accord LX AT at 3,097 lb">Price it →</a></td></tr>
+<tr><td>EX (second figure printed) MT</td><td class="num">3,097 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3097" aria-label="Price a 2001 Honda Accord EX (second figure printed) MT at 3,097 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">3,142 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3142" aria-label="Price a 2001 Honda Accord EX AT at 3,142 lb">Price it →</a></td></tr>
+<tr><td>EX (second figure printed) AT</td><td class="num">3,164 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3164" aria-label="Price a 2001 Honda Accord EX (second figure printed) AT at 3,164 lb">Price it →</a></td></tr>
+<tr><td>LX V-6 AT</td><td class="num">3,274 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3274" aria-label="Price a 2001 Honda Accord LX V-6 AT at 3,274 lb">Price it →</a></td></tr>
+<tr><td>EX V-6 AT</td><td class="num">3,329 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3329" aria-label="Price a 2001 Honda Accord EX V-6 AT at 3,329 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-1f3f4866e72a9dd81aa8ec004c34c89b-2001-honda-accord-sedan-specifications" rel="nofollow noopener" target="_blank">2001 Honda Accord Sedan Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,943 lb.</p>
+</div></details>
+<details class="wv" id="2002-honda-accord" data-search="2002 honda accord sedan" data-make="Honda">
+<summary><span class="wv-name">2002 Honda Accord</span><span class="wv-meta">Sedan · 14 configurations</span><span class="wv-range">2,943–3,329 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Sedan DX MT</td><td class="num">2,943 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2943" aria-label="Price a 2002 Honda Accord Sedan DX MT at 2,943 lb">Price it →</a></td></tr>
+<tr><td>Sedan VP MT</td><td class="num">2,943 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2943" aria-label="Price a 2002 Honda Accord Sedan VP MT at 2,943 lb">Price it →</a></td></tr>
+<tr><td>Sedan DX AT</td><td class="num">3,009 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3009" aria-label="Price a 2002 Honda Accord Sedan DX AT at 3,009 lb">Price it →</a></td></tr>
+<tr><td>Sedan VP AT</td><td class="num">3,009 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3009" aria-label="Price a 2002 Honda Accord Sedan VP AT at 3,009 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX MT</td><td class="num">3,031 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3031" aria-label="Price a 2002 Honda Accord Sedan LX MT at 3,031 lb">Price it →</a></td></tr>
+<tr><td>Sedan SE MT</td><td class="num">3,031 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3031" aria-label="Price a 2002 Honda Accord Sedan SE MT at 3,031 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX MT</td><td class="num">3,075 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3075" aria-label="Price a 2002 Honda Accord Sedan EX MT at 3,075 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX AT</td><td class="num">3,097 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3097" aria-label="Price a 2002 Honda Accord Sedan LX AT at 3,097 lb">Price it →</a></td></tr>
+<tr><td>Sedan SE AT</td><td class="num">3,097 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3097" aria-label="Price a 2002 Honda Accord Sedan SE AT at 3,097 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX MT (second figure printed)</td><td class="num">3,097 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3097" aria-label="Price a 2002 Honda Accord Sedan EX MT (second figure printed) at 3,097 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX AT</td><td class="num">3,142 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3142" aria-label="Price a 2002 Honda Accord Sedan EX AT at 3,142 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX AT (second figure printed)</td><td class="num">3,164 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3164" aria-label="Price a 2002 Honda Accord Sedan EX AT (second figure printed) at 3,164 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX V-6</td><td class="num">3,274 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3274" aria-label="Price a 2002 Honda Accord Sedan LX V-6 at 3,274 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX V-6</td><td class="num">3,329 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3329" aria-label="Price a 2002 Honda Accord Sedan EX V-6 at 3,329 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-8ac22fd0e949e3058af84e004c34c7ff-2002-honda-accord-sedan-specifications" rel="nofollow noopener" target="_blank">2002 Honda Accord Sedan Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,943 lb.</p>
+</div></details>
+<details class="wv" id="2010-honda-accord" data-search="2010 honda accord sedan" data-make="Honda">
+<summary><span class="wv-name">2010 Honda Accord</span><span class="wv-meta">Sedan · 10 configurations</span><span class="wv-range">3,204–3,583 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX MT</td><td class="num">3,204 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3204" aria-label="Price a 2010 Honda Accord LX MT at 3,204 lb">Price it →</a></td></tr>
+<tr><td>LX-P MT</td><td class="num">3,212 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3212" aria-label="Price a 2010 Honda Accord LX-P MT at 3,212 lb">Price it →</a></td></tr>
+<tr><td>LX AT</td><td class="num">3,269 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3269" aria-label="Price a 2010 Honda Accord LX AT at 3,269 lb">Price it →</a></td></tr>
+<tr><td>LX-P AT</td><td class="num">3,278 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3278" aria-label="Price a 2010 Honda Accord LX-P AT at 3,278 lb">Price it →</a></td></tr>
+<tr><td>EX MT</td><td class="num">3,302 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3302" aria-label="Price a 2010 Honda Accord EX MT at 3,302 lb">Price it →</a></td></tr>
+<tr><td>EX-L MT</td><td class="num">3,328 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3328" aria-label="Price a 2010 Honda Accord EX-L MT at 3,328 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">3,362 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3362" aria-label="Price a 2010 Honda Accord EX AT at 3,362 lb">Price it →</a></td></tr>
+<tr><td>EX-L AT</td><td class="num">3,397 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3397" aria-label="Price a 2010 Honda Accord EX-L AT at 3,397 lb">Price it →</a></td></tr>
+<tr><td>EX V-6 AT</td><td class="num">3,553 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3553" aria-label="Price a 2010 Honda Accord EX V-6 AT at 3,553 lb">Price it →</a></td></tr>
+<tr><td>EX-L V-6 AT</td><td class="num">3,583 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3583" aria-label="Price a 2010 Honda Accord EX-L V-6 AT at 3,583 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-11d5ae9b16f8dbcf7fae84004c34bb02-2010-honda-accord-specifications-and-features" rel="nofollow noopener" target="_blank">2010 Honda Accord Specifications and Features</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,204 lb.</p>
+</div></details>
+<details class="wv" id="2005-honda-cr-v" data-search="2005 honda cr-v suv" data-make="Honda">
+<summary><span class="wv-name">2005 Honda CR-V</span><span class="wv-meta">SUV · 4 configurations</span><span class="wv-range">3,406–3,494 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>4WD EX MT</td><td class="num">3,406 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3406" aria-label="Price a 2005 Honda CR-V 4WD EX MT at 3,406 lb">Price it →</a></td></tr>
+<tr><td>4WD LX AT</td><td class="num">3,428 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3428" aria-label="Price a 2005 Honda CR-V 4WD LX AT at 3,428 lb">Price it →</a></td></tr>
+<tr><td>4WD EX AT</td><td class="num">3,472 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3472" aria-label="Price a 2005 Honda CR-V 4WD EX AT at 3,472 lb">Price it →</a></td></tr>
+<tr><td>4WD SE AT</td><td class="num">3,494 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3494" aria-label="Price a 2005 Honda CR-V 4WD SE AT at 3,494 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-199c5b5152258254520134004c34c33a-2005-honda-cr-v-specifications" rel="nofollow noopener" target="_blank">2005 Honda CR-V Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,406 lb.</p>
+</div></details>
+<details class="wv" id="2007-honda-cr-v" data-search="2007 honda cr-v suv" data-make="Honda">
+<summary><span class="wv-name">2007 Honda CR-V</span><span class="wv-meta">SUV · 3 configurations</span><span class="wv-range">3,501–3,534 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 4WD</td><td class="num">3,501 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3501" aria-label="Price a 2007 Honda CR-V LX 4WD at 3,501 lb">Price it →</a></td></tr>
+<tr><td>EX 4WD</td><td class="num">3,532 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3532" aria-label="Price a 2007 Honda CR-V EX 4WD at 3,532 lb">Price it →</a></td></tr>
+<tr><td>EX-L 4WD</td><td class="num">3,534 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3534" aria-label="Price a 2007 Honda CR-V EX-L 4WD at 3,534 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-cfec7ad260e81d6dafb4c5004c34bfca-2007-honda-cr-v-specifications" rel="nofollow noopener" target="_blank">2007 Honda CR-V Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,501 lb.</p>
+</div></details>
+<details class="wv" id="2010-honda-cr-v" data-search="2010 honda cr-v suv" data-make="Honda">
+<summary><span class="wv-name">2010 Honda CR-V</span><span class="wv-meta">SUV · 3 configurations</span><span class="wv-range">3,503–3,554 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 4WD AT</td><td class="num">3,503 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3503" aria-label="Price a 2010 Honda CR-V LX 4WD AT at 3,503 lb">Price it →</a></td></tr>
+<tr><td>EX 4WD AT</td><td class="num">3,534 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3534" aria-label="Price a 2010 Honda CR-V EX 4WD AT at 3,534 lb">Price it →</a></td></tr>
+<tr><td>EX-L 4WD AT</td><td class="num">3,554 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3554" aria-label="Price a 2010 Honda CR-V EX-L 4WD AT at 3,554 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-ede2f6c64ea4db8c30615f004c34badd-2010-honda-cr-v-specifications" rel="nofollow noopener" target="_blank">2010 Honda CR-V Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,503 lb.</p>
+</div></details>
+<details class="wv" id="2014-honda-cr-v" data-search="2014 honda cr-v suv" data-make="Honda">
+<summary><span class="wv-name">2014 Honda CR-V</span><span class="wv-meta">SUV · 5 configurations</span><span class="wv-range">3,426–3,545 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 5AT</td><td class="num">3,426 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3426" aria-label="Price a 2014 Honda CR-V LX 5AT at 3,426 lb">Price it →</a></td></tr>
+<tr><td>EX 5AT</td><td class="num">3,490 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3490" aria-label="Price a 2014 Honda CR-V EX 5AT at 3,490 lb">Price it →</a></td></tr>
+<tr><td>EX-L 5AT</td><td class="num">3,529 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3529" aria-label="Price a 2014 Honda CR-V EX-L 5AT at 3,529 lb">Price it →</a></td></tr>
+<tr><td>EX-L w/RES 5AT</td><td class="num">3,545 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3545" aria-label="Price a 2014 Honda CR-V EX-L w/RES 5AT at 3,545 lb">Price it →</a></td></tr>
+<tr><td>EX-L w/Navi 5AT</td><td class="num">3,545 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3545" aria-label="Price a 2014 Honda CR-V EX-L w/Navi 5AT at 3,545 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-b57d76deca504f07942fc001b9bf590a-2014-honda-cr-v-specifications-and-features" rel="nofollow noopener" target="_blank">2014 Honda CR-V Specifications and Features</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,426 lb.</p>
+</div></details>
+<details class="wv" id="2004-honda-civic" data-search="2004 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2004 Honda Civic</span><span class="wv-meta">Sedan · 8 configurations</span><span class="wv-range">2,449–2,652 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>DX MT</td><td class="num">2,449 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2449" aria-label="Price a 2004 Honda Civic DX MT at 2,449 lb">Price it →</a></td></tr>
+<tr><td>VP MT</td><td class="num">2,480 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2480" aria-label="Price a 2004 Honda Civic VP MT at 2,480 lb">Price it →</a></td></tr>
+<tr><td>DX AT</td><td class="num">2,500 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2500" aria-label="Price a 2004 Honda Civic DX AT at 2,500 lb">Price it →</a></td></tr>
+<tr><td>LX MT</td><td class="num">2,513 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2513" aria-label="Price a 2004 Honda Civic LX MT at 2,513 lb">Price it →</a></td></tr>
+<tr><td>VP AT</td><td class="num">2,544 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2544" aria-label="Price a 2004 Honda Civic VP AT at 2,544 lb">Price it →</a></td></tr>
+<tr><td>LX AT</td><td class="num">2,557 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2557" aria-label="Price a 2004 Honda Civic LX AT at 2,557 lb">Price it →</a></td></tr>
+<tr><td>EX MT</td><td class="num">2,601 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2601" aria-label="Price a 2004 Honda Civic EX MT at 2,601 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">2,652 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2652" aria-label="Price a 2004 Honda Civic EX AT at 2,652 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-db716ff6ead21e5b8aa11d004c34c4cb-2004-honda-civic-sedan-specifications" rel="nofollow noopener" target="_blank">2004 Honda Civic Sedan Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,449 lb.</p>
+</div></details>
+<details class="wv" id="2006-honda-civic" data-search="2006 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2006 Honda Civic</span><span class="wv-meta">Sedan · 6 configurations</span><span class="wv-range">2,628–2,804 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>DX MT</td><td class="num">2,628 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2628" aria-label="Price a 2006 Honda Civic DX MT at 2,628 lb">Price it →</a></td></tr>
+<tr><td>LX MT</td><td class="num">2,685 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2685" aria-label="Price a 2006 Honda Civic LX MT at 2,685 lb">Price it →</a></td></tr>
+<tr><td>DX AT</td><td class="num">2,690 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2690" aria-label="Price a 2006 Honda Civic DX AT at 2,690 lb">Price it →</a></td></tr>
+<tr><td>EX MT</td><td class="num">2,740 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2740" aria-label="Price a 2006 Honda Civic EX MT at 2,740 lb">Price it →</a></td></tr>
+<tr><td>LX AT</td><td class="num">2,751 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2751" aria-label="Price a 2006 Honda Civic LX AT at 2,751 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">2,804 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2804" aria-label="Price a 2006 Honda Civic EX AT at 2,804 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-591334b5ff2cd7fdfabb17004c34c1b5-2006-honda-civic-sedan-and-civic-hybrid-specifications" rel="nofollow noopener" target="_blank">2006 Honda Civic Sedan and Civic Hybrid Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,628 lb.</p>
+</div></details>
+<details class="wv" id="2008-honda-civic" data-search="2008 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2008 Honda Civic</span><span class="wv-meta">Sedan · 9 configurations</span><span class="wv-range">2,628–2,945 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Sedan DX MT</td><td class="num">2,628 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2628" aria-label="Price a 2008 Honda Civic Sedan DX MT at 2,628 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX MT</td><td class="num">2,685 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2685" aria-label="Price a 2008 Honda Civic Sedan LX MT at 2,685 lb">Price it →</a></td></tr>
+<tr><td>Sedan DX AT</td><td class="num">2,690 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2690" aria-label="Price a 2008 Honda Civic Sedan DX AT at 2,690 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX MT</td><td class="num">2,738 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2738" aria-label="Price a 2008 Honda Civic Sedan EX MT at 2,738 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX-L MT</td><td class="num">2,738 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2738" aria-label="Price a 2008 Honda Civic Sedan EX-L MT at 2,738 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX AT</td><td class="num">2,751 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2751" aria-label="Price a 2008 Honda Civic Sedan LX AT at 2,751 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX AT</td><td class="num">2,806 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2806" aria-label="Price a 2008 Honda Civic Sedan EX AT at 2,806 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX-L AT</td><td class="num">2,806 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2806" aria-label="Price a 2008 Honda Civic Sedan EX-L AT at 2,806 lb">Price it →</a></td></tr>
+<tr><td>Sedan Si MT</td><td class="num">2,945 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2945" aria-label="Price a 2008 Honda Civic Sedan Si MT at 2,945 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-f7148944dc8b7f766d58ea004c34bdf7-2008-honda-civic-sedan-specifications" rel="nofollow noopener" target="_blank">2008 Honda Civic Sedan Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,628 lb.</p>
+</div></details>
+<details class="wv" id="2012-honda-civic" data-search="2012 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2012 Honda Civic</span><span class="wv-meta">Sedan · 7 configurations</span><span class="wv-range">2,608–2,795 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>DX MT</td><td class="num">2,608 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2608" aria-label="Price a 2012 Honda Civic DX MT at 2,608 lb">Price it →</a></td></tr>
+<tr><td>LX MT</td><td class="num">2,641 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2641" aria-label="Price a 2012 Honda Civic LX MT at 2,641 lb">Price it →</a></td></tr>
+<tr><td>DX AT</td><td class="num">2,672 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2672" aria-label="Price a 2012 Honda Civic DX AT at 2,672 lb">Price it →</a></td></tr>
+<tr><td>LX AT</td><td class="num">2,705 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2705" aria-label="Price a 2012 Honda Civic LX AT at 2,705 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">2,765 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2765" aria-label="Price a 2012 Honda Civic EX AT at 2,765 lb">Price it →</a></td></tr>
+<tr><td>EX w/ Navi AT</td><td class="num">2,765 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2765" aria-label="Price a 2012 Honda Civic EX w/ Navi AT at 2,765 lb">Price it →</a></td></tr>
+<tr><td>EX-L w/ Navi AT</td><td class="num">2,795 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2795" aria-label="Price a 2012 Honda Civic EX-L w/ Navi AT at 2,795 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-7173188f2d454403afef996afa921a2d-2012-honda-civic-sedan-specifications-and-features" rel="nofollow noopener" target="_blank">2012 Honda Civic Sedan Specifications and Features</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,608 lb.</p>
+</div></details>
+<details class="wv" id="2015-honda-civic" data-search="2015 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2015 Honda Civic</span><span class="wv-meta">Sedan · 7 configurations</span><span class="wv-range">2,749–2,930 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Sedan HF AT</td><td class="num">2,749 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2749" aria-label="Price a 2015 Honda Civic Sedan HF AT at 2,749 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX MT</td><td class="num">2,754 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2754" aria-label="Price a 2015 Honda Civic Sedan LX MT at 2,754 lb">Price it →</a></td></tr>
+<tr><td>Sedan SE AT</td><td class="num">2,786 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2786" aria-label="Price a 2015 Honda Civic Sedan SE AT at 2,786 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX AT</td><td class="num">2,811 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2811" aria-label="Price a 2015 Honda Civic Sedan LX AT at 2,811 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX AT</td><td class="num">2,868 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2868" aria-label="Price a 2015 Honda Civic Sedan EX AT at 2,868 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX-L AT</td><td class="num">2,921 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2921" aria-label="Price a 2015 Honda Civic Sedan EX-L AT at 2,921 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX-L Navi AT</td><td class="num">2,930 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2930" aria-label="Price a 2015 Honda Civic Sedan EX-L Navi AT at 2,930 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-371514b891434858b7cbacd8f9f4e109-2015-civic-sedan-specifications-features" rel="nofollow noopener" target="_blank">2015 Civic Sedan Specifications &amp; Features (American Honda, hondanews.com, 2014-09-16)</a>. Checked Dec 18, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,749 lb.</p>
+</div></details>
+<details class="wv" id="2020-honda-civic" data-search="2020 honda civic sedan" data-make="Honda">
+<summary><span class="wv-name">2020 Honda Civic</span><span class="wv-meta">Sedan · 7 configurations</span><span class="wv-range">2,762–2,963 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Sedan LX 6MT</td><td class="num">2,762 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2762" aria-label="Price a 2020 Honda Civic Sedan LX 6MT at 2,762 lb">Price it →</a></td></tr>
+<tr><td>Sedan LX CVT</td><td class="num">2,771 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2771" aria-label="Price a 2020 Honda Civic Sedan LX CVT at 2,771 lb">Price it →</a></td></tr>
+<tr><td>Sedan Sport 6MT</td><td class="num">2,838 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2838" aria-label="Price a 2020 Honda Civic Sedan Sport 6MT at 2,838 lb">Price it →</a></td></tr>
+<tr><td>Sedan Sport CVT</td><td class="num">2,847 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2847" aria-label="Price a 2020 Honda Civic Sedan Sport CVT at 2,847 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX CVT</td><td class="num">2,917 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2917" aria-label="Price a 2020 Honda Civic Sedan EX CVT at 2,917 lb">Price it →</a></td></tr>
+<tr><td>Sedan EX-L CVT</td><td class="num">2,928 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2928" aria-label="Price a 2020 Honda Civic Sedan EX-L CVT at 2,928 lb">Price it →</a></td></tr>
+<tr><td>Sedan Touring CVT</td><td class="num">2,963 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2963" aria-label="Price a 2020 Honda Civic Sedan Touring CVT at 2,963 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://www.hondainfocenter.com/2020/Civic-Sedan/Feature-Guide/Civic-Sedan-Specifications/" rel="nofollow noopener" target="_blank">2020 Civic Sedan Specifications (Honda Information Center, American Honda)</a>. Checked Dec 18, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,762 lb.</p>
+</div></details>
+<details class="wv" id="2007-honda-odyssey" data-search="2007 honda odyssey minivan" data-make="Honda">
+<summary><span class="wv-name">2007 Honda Odyssey</span><span class="wv-meta">Minivan · 4 configurations</span><span class="wv-range">4,385–4,683 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX</td><td class="num">4,385 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4385" aria-label="Price a 2007 Honda Odyssey LX at 4,385 lb">Price it →</a></td></tr>
+<tr><td>EX</td><td class="num">4,475 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4475" aria-label="Price a 2007 Honda Odyssey EX at 4,475 lb">Price it →</a></td></tr>
+<tr><td>EX-L</td><td class="num">4,542 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4542" aria-label="Price a 2007 Honda Odyssey EX-L at 4,542 lb">Price it →</a></td></tr>
+<tr><td>Touring</td><td class="num">4,683 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4683" aria-label="Price a 2007 Honda Odyssey Touring at 4,683 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-5ced1665fbdac6986ea48f004c34bfc1-2007-honda-odyssey-specifications" rel="nofollow noopener" target="_blank">2007 Honda Odyssey Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,385 lb.</p>
+</div></details>
+<details class="wv" id="2010-honda-odyssey" data-search="2010 honda odyssey minivan" data-make="Honda">
+<summary><span class="wv-name">2010 Honda Odyssey</span><span class="wv-meta">Minivan · 7 configurations</span><span class="wv-range">4,387–4,640 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX AT</td><td class="num">4,387 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4387" aria-label="Price a 2010 Honda Odyssey LX AT at 4,387 lb">Price it →</a></td></tr>
+<tr><td>EX AT</td><td class="num">4,475 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4475" aria-label="Price a 2010 Honda Odyssey EX AT at 4,475 lb">Price it →</a></td></tr>
+<tr><td>EX with RES AT</td><td class="num">4,492 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4492" aria-label="Price a 2010 Honda Odyssey EX with RES AT at 4,492 lb">Price it →</a></td></tr>
+<tr><td>EX-L AT</td><td class="num">4,574 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4574" aria-label="Price a 2010 Honda Odyssey EX-L AT at 4,574 lb">Price it →</a></td></tr>
+<tr><td>EX-L with RES AT</td><td class="num">4,587 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4587" aria-label="Price a 2010 Honda Odyssey EX-L with RES AT at 4,587 lb">Price it →</a></td></tr>
+<tr><td>EX-L with RES &amp; Navi AT</td><td class="num">4,600 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4600" aria-label="Price a 2010 Honda Odyssey EX-L with RES &amp; Navi AT at 4,600 lb">Price it →</a></td></tr>
+<tr><td>Touring AT</td><td class="num">4,640 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4640" aria-label="Price a 2010 Honda Odyssey Touring AT at 4,640 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-94291692cc69bf9eb0ef1c004c34bb38-2010-honda-odyssey-specifications-and-features" rel="nofollow noopener" target="_blank">2010 Honda Odyssey Specifications and Features</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,387 lb.</p>
+</div></details>
+<details class="wv" id="2015-honda-odyssey" data-search="2015 honda odyssey minivan" data-make="Honda">
+<summary><span class="wv-name">2015 Honda Odyssey</span><span class="wv-meta">Minivan · 7 configurations</span><span class="wv-range">4,396–4,613 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 6AT</td><td class="num">4,396 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4396" aria-label="Price a 2015 Honda Odyssey LX 6AT at 4,396 lb">Price it →</a></td></tr>
+<tr><td>EX 6AT</td><td class="num">4,470 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4470" aria-label="Price a 2015 Honda Odyssey EX 6AT at 4,470 lb">Price it →</a></td></tr>
+<tr><td>EX-L 6AT</td><td class="num">4,526 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4526" aria-label="Price a 2015 Honda Odyssey EX-L 6AT at 4,526 lb">Price it →</a></td></tr>
+<tr><td>EX-L w/Navi 6AT</td><td class="num">4,540 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4540" aria-label="Price a 2015 Honda Odyssey EX-L w/Navi 6AT at 4,540 lb">Price it →</a></td></tr>
+<tr><td>EX-L w/RES 6AT</td><td class="num">4,548 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4548" aria-label="Price a 2015 Honda Odyssey EX-L w/RES 6AT at 4,548 lb">Price it →</a></td></tr>
+<tr><td>Touring 6AT</td><td class="num">4,581 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4581" aria-label="Price a 2015 Honda Odyssey Touring 6AT at 4,581 lb">Price it →</a></td></tr>
+<tr><td>Touring Elite 6AT</td><td class="num">4,613 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4613" aria-label="Price a 2015 Honda Odyssey Touring Elite 6AT at 4,613 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/honda-automobiles/releases/release-69a4429c03bb49b199ea9d0504ef0e2e-2015-honda-odyssey-specifications-and-features" rel="nofollow noopener" target="_blank">2015 Honda Odyssey Specifications and Features</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,396 lb.</p>
+</div></details>
+<details class="wv" id="2006-honda-pilot" data-search="2006 honda pilot suv" data-make="Honda">
+<summary><span class="wv-name">2006 Honda Pilot</span><span class="wv-meta">SUV · 3 configurations</span><span class="wv-range">4,453–4,524 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>LX 4WD</td><td class="num">4,453 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4453" aria-label="Price a 2006 Honda Pilot LX 4WD at 4,453 lb">Price it →</a></td></tr>
+<tr><td>EX 4WD</td><td class="num">4,497 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4497" aria-label="Price a 2006 Honda Pilot EX 4WD at 4,497 lb">Price it →</a></td></tr>
+<tr><td>EX-L 4WD</td><td class="num">4,524 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4524" aria-label="Price a 2006 Honda Pilot EX-L 4WD at 4,524 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://hondanews.com/en-US/releases/release-5c844d27e270700fcb0287004c34c125-2006-honda-pilot-specifications" rel="nofollow noopener" target="_blank">2006 Honda Pilot Specifications (American Honda press release, hondanews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,453 lb.</p>
+</div></details>
+<details class="wv" id="2011-jeep-grand-cherokee" data-search="2011 jeep grand cherokee suv" data-make="Jeep">
+<summary><span class="wv-name">2011 Jeep Grand Cherokee</span><span class="wv-meta">SUV · 6 configurations</span><span class="wv-range">4,660–5,210 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>Laredo 3.6L V6 4WD</td><td class="num">4,660 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4660" aria-label="Price a 2011 Jeep Grand Cherokee Laredo 3.6L V6 4WD at 4,660 lb">Price it →</a></td></tr>
+<tr><td>Limited 3.6L V6 4WD</td><td class="num">4,850 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4850" aria-label="Price a 2011 Jeep Grand Cherokee Limited 3.6L V6 4WD at 4,850 lb">Price it →</a></td></tr>
+<tr><td>Overland 3.6L V6 4WD</td><td class="num">4,956 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4956" aria-label="Price a 2011 Jeep Grand Cherokee Overland 3.6L V6 4WD at 4,956 lb">Price it →</a></td></tr>
+<tr><td>Laredo 5.7L V8 4WD</td><td class="num">5,020 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5020" aria-label="Price a 2011 Jeep Grand Cherokee Laredo 5.7L V8 4WD at 5,020 lb">Price it →</a></td></tr>
+<tr><td>Limited 5.7L V8 4WD</td><td class="num">5,150 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5150" aria-label="Price a 2011 Jeep Grand Cherokee Limited 5.7L V8 4WD at 5,150 lb">Price it →</a></td></tr>
+<tr><td>Overland 5.7L V8 4WD</td><td class="num">5,210 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=5210" aria-label="Price a 2011 Jeep Grand Cherokee Overland 5.7L V8 4WD at 5,210 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2011_Jeep_Grand_Cherokee_Specifications.pdf" rel="nofollow noopener" target="_blank">2011 Jeep Grand Cherokee Specifications</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 4,660 lb.</p>
+</div></details>
+<details class="wv" id="2008-jeep-liberty" data-search="2008 jeep liberty suv" data-make="Jeep">
+<summary><span class="wv-name">2008 Jeep Liberty</span><span class="wv-meta">SUV · 1 configuration</span><span class="wv-range">4,222 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>3.7L V6 · 4WD (all 4WD trims)</td><td class="num">4,222 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4222" aria-label="Price a 2008 Jeep Liberty 3.7L V6 · 4WD (all 4WD trims) at 4,222 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2008LibertySpecificationsLaunchKit.pdf" rel="nofollow noopener" target="_blank">2008 Jeep Liberty Specifications (Launch Kit)</a>. Checked Dec 19, 2026.</p>
+</div></details>
+<details class="wv" id="2012-jeep-wrangler" data-search="2012 jeep wrangler suv" data-make="Jeep">
+<summary><span class="wv-name">2012 Jeep Wrangler</span><span class="wv-meta">SUV · 12 configurations</span><span class="wv-range">3,760–4,340 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>2-door Sport manual</td><td class="num">3,760 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3760" aria-label="Price a 2012 Jeep Wrangler 2-door Sport manual at 3,760 lb">Price it →</a></td></tr>
+<tr><td>2-door Sport automatic</td><td class="num">3,785 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3785" aria-label="Price a 2012 Jeep Wrangler 2-door Sport automatic at 3,785 lb">Price it →</a></td></tr>
+<tr><td>2-door Sahara manual</td><td class="num">3,951 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3951" aria-label="Price a 2012 Jeep Wrangler 2-door Sahara manual at 3,951 lb">Price it →</a></td></tr>
+<tr><td>2-door Sahara automatic</td><td class="num">3,976 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3976" aria-label="Price a 2012 Jeep Wrangler 2-door Sahara automatic at 3,976 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Sport manual</td><td class="num">4,075 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4075" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Sport manual at 4,075 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Sport automatic</td><td class="num">4,100 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4100" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Sport automatic at 4,100 lb">Price it →</a></td></tr>
+<tr><td>2-door Rubicon manual</td><td class="num">4,104 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4104" aria-label="Price a 2012 Jeep Wrangler 2-door Rubicon manual at 4,104 lb">Price it →</a></td></tr>
+<tr><td>2-door Rubicon automatic</td><td class="num">4,129 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4129" aria-label="Price a 2012 Jeep Wrangler 2-door Rubicon automatic at 4,129 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Sahara manual</td><td class="num">4,269 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4269" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Sahara manual at 4,269 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Sahara automatic</td><td class="num">4,294 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4294" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Sahara automatic at 4,294 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Rubicon manual</td><td class="num">4,315 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4315" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Rubicon manual at 4,315 lb">Price it →</a></td></tr>
+<tr><td>Unlimited 4-door Rubicon automatic</td><td class="num">4,340 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=4340" aria-label="Price a 2012 Jeep Wrangler Unlimited 4-door Rubicon automatic at 4,340 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf" rel="nofollow noopener" target="_blank">2012 Jeep Wrangler Specifications (media.chrysler.com)</a>; <a href="https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Unltd_Specs.pdf" rel="nofollow noopener" target="_blank">2012 Jeep Wrangler Unlimited Specifications (media.chrysler.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,760 lb.</p>
+</div></details>
+<details class="wv" id="2008-mazda-mazda3" data-search="2008 mazda mazda3 sedan" data-make="Mazda">
+<summary><span class="wv-name">2008 Mazda Mazda3</span><span class="wv-meta">Sedan · 8 configurations</span><span class="wv-range">2,780–2,974 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>I MT</td><td class="num">2,780 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2780" aria-label="Price a 2008 Mazda Mazda3 I MT at 2,780 lb">Price it →</a></td></tr>
+<tr><td>I PZEV MT</td><td class="num">2,795 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2795" aria-label="Price a 2008 Mazda Mazda3 I PZEV MT at 2,795 lb">Price it →</a></td></tr>
+<tr><td>I AT</td><td class="num">2,811 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2811" aria-label="Price a 2008 Mazda Mazda3 I AT at 2,811 lb">Price it →</a></td></tr>
+<tr><td>I PZEV AT</td><td class="num">2,828 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2828" aria-label="Price a 2008 Mazda Mazda3 I PZEV AT at 2,828 lb">Price it →</a></td></tr>
+<tr><td>S MT</td><td class="num">2,906 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2906" aria-label="Price a 2008 Mazda Mazda3 S MT at 2,906 lb">Price it →</a></td></tr>
+<tr><td>S PZEV MT</td><td class="num">2,921 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2921" aria-label="Price a 2008 Mazda Mazda3 S PZEV MT at 2,921 lb">Price it →</a></td></tr>
+<tr><td>S AT</td><td class="num">2,959 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2959" aria-label="Price a 2008 Mazda Mazda3 S AT at 2,959 lb">Price it →</a></td></tr>
+<tr><td>S PZEV AT</td><td class="num">2,974 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2974" aria-label="Price a 2008 Mazda Mazda3 S PZEV AT at 2,974 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://news.mazdausa.com/download/2008-MAZDA3-Spec.pdf" rel="nofollow noopener" target="_blank">2008 MAZDA3 Spec Deck (Version 2008.2)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,780 lb.</p>
+</div></details>
+<details class="wv" id="2013-nissan-altima" data-search="2013 nissan altima sedan" data-make="Nissan">
+<summary><span class="wv-name">2013 Nissan Altima</span><span class="wv-meta">Sedan · 7 configurations</span><span class="wv-range">3,108–3,355 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>2.5</td><td class="num">3,108 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3108" aria-label="Price a 2013 Nissan Altima 2.5 at 3,108 lb">Price it →</a></td></tr>
+<tr><td>2.5 S</td><td class="num">3,114 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3114" aria-label="Price a 2013 Nissan Altima 2.5 S at 3,114 lb">Price it →</a></td></tr>
+<tr><td>2.5 SV</td><td class="num">3,121 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3121" aria-label="Price a 2013 Nissan Altima 2.5 SV at 3,121 lb">Price it →</a></td></tr>
+<tr><td>2.5 SL</td><td class="num">3,187 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3187" aria-label="Price a 2013 Nissan Altima 2.5 SL at 3,187 lb">Price it →</a></td></tr>
+<tr><td>3.5 S</td><td class="num">3,295 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3295" aria-label="Price a 2013 Nissan Altima 3.5 S at 3,295 lb">Price it →</a></td></tr>
+<tr><td>3.5 SV</td><td class="num">3,323 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3323" aria-label="Price a 2013 Nissan Altima 3.5 SV at 3,323 lb">Price it →</a></td></tr>
+<tr><td>3.5 SL</td><td class="num">3,355 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3355" aria-label="Price a 2013 Nissan Altima 3.5 SL at 3,355 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://usa.nissannews.com/en-US/releases/2013-nissan-altima-sedan-specifications" rel="nofollow noopener" target="_blank">2013 Nissan Altima Sedan Specifications (Nissan press kit, usa.nissannews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,108 lb.</p>
+</div></details>
+<details class="wv" id="2019-nissan-rogue" data-search="2019 nissan rogue suv" data-make="Nissan">
+<summary><span class="wv-name">2019 Nissan Rogue</span><span class="wv-meta">SUV · 3 configurations</span><span class="wv-range">3,456–3,549 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>S FWD</td><td class="num">3,456 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3456" aria-label="Price a 2019 Nissan Rogue S FWD at 3,456 lb">Price it →</a></td></tr>
+<tr><td>SV FWD</td><td class="num">3,488 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3488" aria-label="Price a 2019 Nissan Rogue SV FWD at 3,488 lb">Price it →</a></td></tr>
+<tr><td>SL FWD</td><td class="num">3,549 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3549" aria-label="Price a 2019 Nissan Rogue SL FWD at 3,549 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://usa.nissannews.com/en-US/releases/us-2019-nissan-rogue-specs" rel="nofollow noopener" target="_blank">2019 Nissan Rogue Specifications (Nissan press kit, usa.nissannews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 3,456 lb.</p>
+</div></details>
+<details class="wv" id="2017-nissan-sentra" data-search="2017 nissan sentra sedan" data-make="Nissan">
+<summary><span class="wv-name">2017 Nissan Sentra</span><span class="wv-meta">Sedan · 9 configurations</span><span class="wv-range">2,848–3,105 lb</span></summary>
+<div class="wv-body">
+<div class="table-box"><table class="data"><thead><tr><th>Configuration</th><th class="num">Curb weight</th><th><span class="sr">Price it</span></th></tr></thead><tbody>
+<tr><td>S MT</td><td class="num">2,848 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2848" aria-label="Price a 2017 Nissan Sentra S MT at 2,848 lb">Price it →</a></td></tr>
+<tr><td>S CVT</td><td class="num">2,857 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2857" aria-label="Price a 2017 Nissan Sentra S CVT at 2,857 lb">Price it →</a></td></tr>
+<tr><td>SV</td><td class="num">2,877 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2877" aria-label="Price a 2017 Nissan Sentra SV at 2,877 lb">Price it →</a></td></tr>
+<tr><td>SR</td><td class="num">2,920 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2920" aria-label="Price a 2017 Nissan Sentra SR at 2,920 lb">Price it →</a></td></tr>
+<tr><td>SL</td><td class="num">2,943 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=2943" aria-label="Price a 2017 Nissan Sentra SL at 2,943 lb">Price it →</a></td></tr>
+<tr><td>SR Turbo MT</td><td class="num">3,009 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3009" aria-label="Price a 2017 Nissan Sentra SR Turbo MT at 3,009 lb">Price it →</a></td></tr>
+<tr><td>NISMO MT</td><td class="num">3,037 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3037" aria-label="Price a 2017 Nissan Sentra NISMO MT at 3,037 lb">Price it →</a></td></tr>
+<tr><td>SR Turbo CVT</td><td class="num">3,076 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3076" aria-label="Price a 2017 Nissan Sentra SR Turbo CVT at 3,076 lb">Price it →</a></td></tr>
+<tr><td>NISMO CVT</td><td class="num">3,105 lb</td><td class="wv-go"><a href="/junk-car-offer-calculator/?weight=3105" aria-label="Price a 2017 Nissan Sentra NISMO CVT at 3,105 lb">Price it →</a></td></tr>
+</tbody></table></div>
+<p class="wv-src"><span class="pill">US verified</span> Manufacturer spec: <a href="https://usa.nissannews.com/en-US/releases/2017-nissan-sentra-specifications" rel="nofollow noopener" target="_blank">2017 Nissan Sentra Specifications (Nissan press kit, usa.nissannews.com)</a>. Checked Dec 19, 2026.</p>
+<p class="wv-hint">Don't know the trim? Price it at the lightest configuration, 2,848 lb.</p>
+</div></details>
+<!-- weights:end -->
+</div>
+<div class="wl-empty" data-wl-empty hidden>
+<p><strong>That vehicle isn't verified yet.</strong> Enter a weight you know in the <a href="/junk-car-offer-calculator/">offer calculator</a>, or <a href="#request">request it</a> and we'll verify the most requested first.</p>
+</div>
+<div class="ticket-cta">
+<p><strong>Not on the list?</strong> Tell us which vehicles you get calls about.</p>
+<a class="btn btn-primary btn-sm" href="#request" data-track="lookup_request">Request a vehicle</a>
+</div>
 </div>
 </section>
 <div class="ticks" aria-hidden="true"></div>
-<section class="wrap section split">
-<div class="prose">
-<h2>What you'll get</h2>
-<p>Pick the year, make and model. If the weight depends on something like cab, bed or drivetrain, we ask that one question. Every result shows where the weight came from.</p>
-<h2>Where weights come from</h2>
-<ul>
-<li>NHTSA vehicle data for US makes and models by year</li>
-<li>Transport Canada vehicle specifications for curb weight</li>
-<li>Manufacturer specification documents to verify the most requested vehicles</li>
-</ul>
-<p>We never use gross vehicle weight rating, payload or towing capacity in place of curb weight.</p>
+<section class="wrap section prose">
+<h2>What "verified" means here</h2>
+<p>Every weight on this page was copied from a specification document the manufacturer published for the US market, such as a press kit or spec sheet, for that exact model year. The source is listed under each vehicle, along with the date we checked it.</p>
+<p>We build our wider weight database from government vehicle data from NHTSA and Transport Canada. Those weights are estimates until we confirm them against a manufacturer document, so they aren't shown here. When a vehicle passes that check, it joins this list.</p>
+<h2>Curb weight is not scale weight</h2>
+<p>Curb weight is the vehicle with standard equipment, full fluids and no passengers or cargo. A scrap car often weighs less on the yard's scale: fuel and fluids may be drained, and parts such as the battery, wheels or catalytic converter may be gone. It can also weigh more if it's full of junk. Your yard pays on its scale ticket, so treat curb weight as a starting point.</p>
+<p>Gross vehicle weight rating (GVWR), payload and towing capacity are different numbers. We never use them in place of curb weight.</p>
+<h2>When the trim is unknown</h2>
+<p>Most vehicles come in several configurations, and the weight can differ by a few hundred pounds between them. If you can't confirm the trim, engine or drivetrain, price the car at the lightest configuration listed. That way your offer doesn't count on metal that may not be there.</p>
+<h2>From weight to offer</h2>
+<p>Press <strong>Price it</strong> next to any configuration to open the <a href="/junk-car-offer-calculator/">junk car offer calculator</a> with that weight filled in. If your yard quotes in a different unit, the <a href="/scrap-price-per-ton-converter/">scrap price per ton converter</a> shows what the quote means per pound and per car.</p>
+</section>
+<section id="faq" class="rule">
+<div class="wrap narrow section">
+<p class="eyebrow">FAQ</p>
+<h2 class="display-2" style="margin-bottom:28px">Common questions.</h2>
+<div class="faq">
+<details open><summary>How much does a car weigh?</summary><p>Most compact and midsize sedans weigh roughly 2,500 to 3,600 lb at curb weight. Minivans and midsize SUVs are often 4,000 to 5,000 lb, and full-size pickups can pass 5,500 lb. Look up the exact model year above when you can.</p></details>
+<details><summary>Why isn't my vehicle listed?</summary><p>We only list a vehicle after checking its weight against the manufacturer's US specifications for that model year. Request it below and we'll verify the most requested vehicles first.</p></details>
+<details><summary>Which weight should I use if I don't know the trim?</summary><p>Use the lightest configuration listed for that year, make and model. It keeps your offer from relying on weight the car may not have.</p></details>
+<details><summary>Will the yard pay on this weight?</summary><p>No. Yards pay on their own scale weight, which can be lower than curb weight if fluids or parts are missing. Use curb weight to estimate before you see the car.</p></details>
 </div>
-<div>
-<div class="labels" role="list" aria-label="Confidence labels">
-<div role="listitem"><b>US verified</b><span>One weight, confirmed configuration</span></div>
-<div role="listitem"><b>Canadian estimate</b><span>Matched spec, labeled as an estimate</span></div>
-<div role="listitem"><b>Range</b><span>Offer is based on the low end</span></div>
-<div role="listitem" class="warn"><b>Enter weight</b><span>Not covered yet. Request it.</span></div>
 </div>
-<p class="muted" style="font-size:16px;margin-top:20px">Already know the weight? Use the <a href="/junk-car-offer-calculator/">junk car offer calculator</a>.</p>
-</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a car weigh?", "acceptedAnswer": {"@type": "Answer", "text": "Most compact and midsize sedans weigh roughly 2,500 to 3,600 lb at curb weight. Minivans and midsize SUVs are often 4,000 to 5,000 lb, and full-size pickups can pass 5,500 lb. Look up the exact model year above when you can."}}, {"@type": "Question", "name": "Why isn't my vehicle listed?", "acceptedAnswer": {"@type": "Answer", "text": "We only list a vehicle after checking its weight against the manufacturer's US specifications for that model year. Request it below and we'll verify the most requested vehicles first."}}, {"@type": "Question", "name": "Which weight should I use if I don't know the trim?", "acceptedAnswer": {"@type": "Answer", "text": "Use the lightest configuration listed for that year, make and model. It keeps your offer from relying on weight the car may not have."}}, {"@type": "Question", "name": "Will the yard pay on this weight?", "acceptedAnswer": {"@type": "Answer", "text": "No. Yards pay on their own scale weight, which can be lower than curb weight if fluids or parts are missing. Use curb weight to estimate before you see the car."}}]}</script>
 </section>
 <section id="request" class="rule">
 <div class="wrap section split">
@@ -91,8 +602,8 @@
 <div class="wrap section split">
 <div>
 <p class="eyebrow">Early access</p>
-<h2 class="display-2" style="margin-bottom:16px">Get vehicle lookup first.</h2>
-<p style="margin:0;font-size:19px">Early access members get the vehicle weight lookup first, so the weight fills in for you and quotes take seconds. We're starting with buyers in Michigan. Free during early access.</p>
+<h2 class="display-2" style="margin-bottom:16px">Get the full lookup first.</h2>
+<p style="margin:0;font-size:19px">Early access members get new verified vehicles first, and the weight will fill in for you inside the calculators. We're starting with buyers in Michigan. Free during early access.</p>
 </div>
 <div class="panel">
 <form class="form-grid" data-lead="early_access">
@@ -123,6 +634,7 @@
 <a href="/scrap-car-value-calculator/">Scrap car value calculator</a>
 <a href="/tow-job-profit-calculator/">Tow job profit calculator</a>
 <a href="/vehicle-weight-lookup/">Vehicle weight lookup</a>
+<a href="/scrap-price-per-ton-converter/">Scrap price per ton converter</a>
 <a href="/privacy/">Privacy</a>
 </nav>
 <span>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</span>
@@ -131,5 +643,6 @@
 <script src="/assets/calc.js" defer></script>
 <script src="/assets/hooks.js" defer></script>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/lookup.js" defer></script>
 </body>
 </html>
